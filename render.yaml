@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ecoshield
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python -m ml.train
+    startCommand: gunicorn -w 1 "app:create_app()"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: BEHIND_PROXY
+        value: "1"
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false

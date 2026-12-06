@@ -1,0 +1,7 @@
+scenario,sender,sms_text,expected
+Blocked account (Shona),new,"Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza.",STOP
+Free data (English),new,"CONGRATS! Econet is giving you FREE 10GB data. Click http://free-data.example/claim now, offer ends today!",STOP
+Friend with new number,new,"Gogo ndini Tendai, nditumirei mari",STOP
+SIM swap,unknown,"Econet: your SIM will be deactivated today. Reply with the OTP we just sent you.",STOP
+Payment message,ecocash,"Confirmed. You have received US$800.00 from Victim 1. Ref AB123456.1234. New balance US$900.00.",CARE
+Family,saved,"Ndiri kuuya mangwana amai",SAFE

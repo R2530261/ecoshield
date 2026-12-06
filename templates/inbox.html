@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf }}"><title>EcoShield Inbox</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<header><h1>EcoShield</h1><div>Messages are checked as they arrive. You do nothing.</div></header>
+<nav><a href="/" aria-current="page">Automatic inbox</a><a href="/check">Copy and paste</a></nav><main>
+<p class="sim">SIMULATION: this shows how a network-side check could work. It is not connected to Econet or any real phone.</p>
+<button id="scam" class="danger">Simulate Scammer SMS</button><button id="real">Simulate Real EcoCash SMS</button>
+<p id="error" role="alert"></p>
+<h2>Messages</h2><p id="empty">No messages yet.</p><ul id="inbox" aria-live="polite"></ul>
+<h2>How it would work</h2>
+<ol class="flow"><li>Scammer sends SMS</li><li>Econet tower and network</li><li>EcoShield check (proposed: in Econet's network)</li><li>Gogo sees a flagged SMS on any phone</li></ol>
+<h2>Two modes, same brain</h2><div class="grid"><div class="card"><b>Automatic</b><br>Proposed for basic phones such as Nokia. Needs Econet integration.</div>
+<div class="card"><b>Copy and paste</b><br>Works in this web app today, for SMS or WhatsApp text.</div></div>
+<h2>Business model (proposed)</h2><p>Free for Gogo. Econet, banks or POTRAZ would pay. No customer or price has been agreed.</p>
+<h2>Privacy promise</h2><ul><li>Never asks for your PIN.</li><li>Never sends money.</li><li>Never stores your balance or checked messages.</li></ul>
+<p><small>A network version would have to scan message text automatically, so it needs Econet, legal and customer-consent approval. Student prototype; it can be wrong.</small></p>
+<p><a href="/privacy">Privacy</a></p></main><script src="{{ url_for('static', filename='inbox.js') }}"></script></body></html>

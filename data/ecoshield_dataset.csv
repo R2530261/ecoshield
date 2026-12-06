@@ -1,0 +1,1001 @@
+sms_text,label,scam_type,language,source
+"Dear customer, Job offer in Harare: earn $646 weekly. Pay registration fee to 078XXX XXXX today.",FAKE,fake_job,en,synthetic:fake_job:t0
+"You have received $294 from Victim 1. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+ZESA token purchase successful. Amount ZiG1561.00. Units 10:15 kWh. Ref MY868924.5067.,REAL,none,en,synthetic:real_utility:t0
+Hesi. Makorokoto! Mawana 50GB yemahara kubva kuEconet. Dzvanyai http://ecocash-bonus.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Dear customer, Confirmed you received ZiG240.00 Ref BU423466.4068. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Chipatara cheRusape: musakanganwa zuva renyu rekudzoka Friday na15:00.,REAL,none,sn,synthetic:real_hospital:t1
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Ndatenda.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Hesi. Gogo ndiri muchipatara kuHarare, tumirai US$876.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Bulawayo City Council: water will be off mangwana from 15:00.,REAL,none,en,synthetic:real_utility:t4
+"Hi its me Victim 2, phone yangu yafa. Send $371 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Siyabonga.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+CashIn of ZiG4385.00 from agent Gweru successful. Ref EX191549.2313. Balance US$559.24. Mufare.,REAL,none,en,synthetic:real_ecocash:t2
+Hesi. You qualify for an instant EcoCash loan of $249. Enter your PIN at bit.example/10GB,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Gweru Primary: consultation day is Monday at 17:45. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+URGENT! Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza. Ndatenda.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Mama, ngiyabuya Chitatu. Lifuna ngithenge ini eMasvingo? Thanks.",REAL,none,nd,synthetic:real_family:t6
+"Info: Sekuru, mvura yanaya here kuBindura? Tinokukwazisai. Thanks.",REAL,none,sn,synthetic:real_family:t4
+"Salibonani gogo, ngifikile eMutare. Ngizalifonela ntambama.",REAL,none,nd,synthetic:real_family:t5
+Mhoroi. Usuthole $363 evela ku Victim 8. Ref ZU662354.3626. Imali esele ZiG2958.10. Maita basa.,REAL,none,nd,synthetic:real_ecocash:t6
+"Hesi. Sekuru, mvura yanaya here kuMasvingo? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+"Ndapota nditumirewo mari yebhazi $17 kana mawana mukana, ndichataura nemi pafoni. Regards.",REAL,none,sn,synthetic:real_family:t9
+"Dear customer, CONGRATS! Econet is giving you FREE 20GB data. Click bit.example/10GB now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Nkayi City Council: water will be off Chishanu from 10:00.,REAL,none,en,synthetic:real_utility:t4
+Makadii. Usuthole ZiG4579.00 evela ku Victim 7. Ref CW185159.1438. Imali esele US$440.53. Maita basa.,REAL,none,nd,synthetic:real_ecocash:t6
+Hesi. ZESA: magetsi achadzimwa muMasvingo Chishanu kubva na17:45.,REAL,none,sn,synthetic:real_utility:t2
+"Hesi. Confirmed you received ZiG955.00 Ref GL137259.1061. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Gogo ndiri muchipatara kuBulawayo, tumirai $593 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+URGENT! Halala! Uzuze 10GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Hi its me Victim 8, phone yangu yafa. Send US$863.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+URGENT! Job offer in Bulawayo: earn ZiG3019.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Makorokoto! Mawana 5GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Info: Mama, ngiyabuya mangwana. Lifuna ngithenge ini eChitungwiza? Thanks.",REAL,none,nd,synthetic:real_family:t6
+"Mama, ngiyabuya Chitatu. Lifuna ngithenge ini eMasvingo? Ngiyabonga.",REAL,none,nd,synthetic:real_family:t6
+"Vabereki, musangano wechikoro uripo kusasa na11:45 paChitungwiza Primary.",REAL,none,sn,synthetic:real_school:t1
+"Info: Gogo, mari yechikoro ndatumira. Tarisai balance yenyu.",REAL,none,sn,synthetic:real_family:t1
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Mufare.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Dear customer, Halala! Uzuze 50GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.",FAKE,free_data,nd,synthetic:free_data:t2
+"Vabereki, musangano wechikoro uripo Chitatu na7:30 paGweru Primary.",REAL,none,sn,synthetic:real_school:t1
+Hesi. EcoCash: You received US$828.00. Call 077XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+CashOut ZiG1020.00 at Masvingo agent confirmed. Ref AT970645.2117. New wallet balance US$448.05. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+"You have received US$408.00 from Victim 9. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+URGENT! EcoCash alert: wallet suspended. Verify at http://ecocash-bonus.example or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Job offer in Harare: earn ZiG1361.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Hesi. Job offer in Masvingo: earn $574 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"Salibonani gogo, ngifikile eMasvingo. Ngizalifonela ntambama. Ngiyabonga.",REAL,none,nd,synthetic:real_family:t5
+Hesi. Isibhedlela seGweru: libuye ngoChishanu ngo9:30 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Transfer confirmed: ZiG1133.00 sent to Victim 5. Approval code BM503472.5646. Your EcoCash balance is US$634.55. Maita basa.,REAL,none,en,synthetic:real_ecocash:t1
+Good day. Airtime purchase of $54 successful. Ref ST187203.6352. EcoCash balance US$73.10. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t7
+Free 5GB for Bindura customers! Ngenai pa http://free-data.example/claim then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Hesi. Mhoro amai, ndasvika zvakanaka kuBindura. Ndichafona manheru. Regards.",REAL,none,sn,synthetic:real_family:t0
+Good day. Airtime purchase of US$254.00 successful. Ref BZ543653.6082. EcoCash balance US$250.23. Mufare.,REAL,none,en,synthetic:real_ecocash:t7
+URGENT! EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour. Thanks.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Sawubona. Airtime purchase of ZiG2779.00 successful. Ref WF233263.8992. EcoCash balance US$362.89. Regards.,REAL,none,en,synthetic:real_ecocash:t7
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza. Ndatenda.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Dear customer, Job offer in Bulawayo: earn US$217.00 weekly. Pay registration fee to 078XXX XXXX today.",FAKE,fake_job,en,synthetic:fake_job:t0
+"Dear customer, Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai http://free-data.example/claim izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+Hesi. Ndiri kuuya kusasa. Munoda shuga here kana mafuta? Thanks.,REAL,none,sn,synthetic:real_family:t3
+Mhoroi. You paid $739 to a merchant in Bindura. Txn ID WK445578.4991. Bal ZiG4591.65. Mufare.,REAL,none,en,synthetic:real_ecocash:t3
+ZESA: magetsi achadzimwa muHarare Chishanu kubva na12:00.,REAL,none,sn,synthetic:real_utility:t2
+Isibhedlela seChitungwiza: libuye ngoFriday ngo12:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Hesi. Chipatara cheRusape: musakanganwa zuva renyu rekudzoka Chishanu na7:30.,REAL,none,sn,synthetic:real_hospital:t1
+Ndiri kuuya Chishanu. Munoda shuga here kana mafuta?,REAL,none,sn,synthetic:real_family:t3
+"URGENT! Confirmed. You have received $797 from Victim 1. Ref SM658654.2107. New balance US$768.18. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Makadii. Confirmed. You have received ZiG2445.00 from Victim 7 077XXX XXXX. Ref UP738430.9314. New balance US$242.26. Regards.,REAL,none,en,synthetic:real_ecocash:t0
+"URGENT! Confirmed. You have received $785 from Victim 1. Ref ZY214365.4591. New balance US$121.16. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Dear customer, I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Thanks.",FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Hesi. Mama, ngiyabuya Monday. Lifuna ngithenge ini eRusape? Siyabonga.",REAL,none,nd,synthetic:real_family:t6
+URGENT! Basa riripo kuMasvingo. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Network upgrade kuGokwe: call 077XXX XXXX and give agent your OTP to keep your line. Mufare.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Mhoroi. CashOut US$447.00 at Harare agent confirmed. Ref FL125488.9515. New wallet balance US$67.87. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+"Hesi. CONGRATS! Econet is giving you FREE 50GB data. Click bit.example/10GB now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Dear customer, Network upgrade kuNkayi: call 077XXX XXXX and give agent your OTP to keep your line. Mufare.",FAKE,sim_swap,mix,synthetic:sim_swap:t3
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Mufare.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+CashOut ZiG3956.00 at Bindura agent confirmed. Ref ZV491330.9397. New wallet balance ZiG3141.84. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t4
+"Info: Sekuru, mvura yanaya here kuMasvingo? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+"Matambira ZiG1183.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Confirmed. You have received $39 from Victim 3. Ref EM227930.2834. New balance ZiG3420.08. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Siyabonga.",REAL,none,sn,synthetic:real_family:t1
+"Confirmed. You have received US$126.00 from Victim 8. Ref TH721549.7812. New balance US$169.86. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Hesi. Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Maita basa.",REAL,none,sn,synthetic:real_family:t1
+ZESA token purchase successful. Amount $234. Units 17:30 kWh. Ref RU112458.9132.,REAL,none,en,synthetic:real_utility:t0
+URGENT! Network upgrade kuBulawayo: call 077XXX XXXX and give agent your OTP to keep your line. Ndatenda.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+"Dear customer, Gogo ndiri muchipatara kuBindura, tumirai ZiG2293.00 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Isibhedlela seChitungwiza: libuye ngoFriday ngo7:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Dear customer, Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Maita basa.",FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Basa riripo kuHarare. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Good day. You paid $225 to a merchant in Gweru. Txn ID KU953955.1451. Bal ZiG1152.78. Maita basa.,REAL,none,en,synthetic:real_ecocash:t3
+"Hesi. CONGRATS! Econet is giving you FREE 20GB data. Click bit.example/10GB now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Hesi. Vabereki, musangano wechikoro uripo Friday na11:30 paMutare Primary.",REAL,none,sn,synthetic:real_school:t1
+Info: Isibhedlela seMutare: libuye ngoChitatu ngo9:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"URGENT! You have received $760 from Victim 2. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Transfer confirmed: ZiG433.00 sent to Victim 6. Approval code SX760047.8304. Your EcoCash balance is US$49.37. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+Makadii. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Maita basa.,REAL,none,en,synthetic:real_ecocash:t8
+You qualify for an instant EcoCash loan of US$382.00. Enter your PIN at www.econet-promo.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Mufare.,REAL,none,en,synthetic:real_ecocash:t8
+Sawubona. Confirmed. You have received $434 from Victim 3 077XXX XXXX. Ref DX525215.7257. New balance ZiG1144.13. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t0
+URGENT! EcoCash: You received $545. Call 077XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Airtime purchase of $761 successful. Ref MG890795.3409. EcoCash balance ZiG1659.75. Mufare.,REAL,none,en,synthetic:real_ecocash:t7
+CashIn of US$747.00 from agent Masvingo successful. Ref LG361941.2235. Balance US$173.24.,REAL,none,en,synthetic:real_ecocash:t2
+"Dear customer, SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Regards.",FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Gogo yimi inombolo yami entsha. Ngicela $589 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Regards.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Dear customer, Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Ndatenda.",FAKE,sim_swap,en,synthetic:sim_swap:t0
+Sawubona. Matambira $257 kubva kuna Victim 1. Ref CV524170.5922. Mari yasara ZiG1147.65. Siyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+ZESA: planned maintenance in Nkayi on kusasa from 15:00. We apologise.,REAL,none,en,synthetic:real_utility:t1
+URGENT! Gogo yimi inombolo yami entsha. Ngicela ZiG4942.00 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Free 10GB for Bulawayo customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Hesi. Bazali, umhlangano wesikolo ngoFriday ngo13:00.",REAL,none,nd,synthetic:real_school:t3
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Maita basa.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Ndapota nditumirewo mari yebhazi US$308.00 kana mawana mukana, ndichataura nemi pafoni. Thanks.",REAL,none,sn,synthetic:real_family:t9
+Usuthole $103 evela ku Victim 6. Ref DG916639.8944. Imali esele US$522.46. Regards.,REAL,none,nd,synthetic:real_ecocash:t6
+Reminder: school fees of US$887.00 are due Chishanu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Ngiyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Salibonani gogo, ngifikile eMasvingo. Ngizalifonela ntambama. Thanks.",REAL,none,nd,synthetic:real_family:t5
+CashIn of ZiG3916.00 from agent Gokwe successful. Ref SK648051.2392. Balance ZiG4993.62. Thanks.,REAL,none,en,synthetic:real_ecocash:t2
+Mhoroi. CashOut US$552.00 at Gweru agent confirmed. Ref FT150919.1540. New wallet balance ZiG456.27. Maita basa.,REAL,none,en,synthetic:real_ecocash:t4
+"Hi its me Victim 6, phone yangu yafa. Send $349 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Info: Sekuru, mvura yanaya here kuMutare? Tinokukwazisai.",REAL,none,sn,synthetic:real_family:t4
+Sawubona. CashOut ZiG3793.00 at Gokwe agent confirmed. Ref AY144074.1621. New wallet balance ZiG1082.78. Mufare.,REAL,none,en,synthetic:real_ecocash:t4
+"Dear customer, Econet: your SIM will be deactivated today. Reply with the OTP we just sent you.",FAKE,sim_swap,en,synthetic:sim_swap:t0
+Harare Clinic reminder: your review date is kusasa at 8:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Hesi. ZESA: magetsi achadzimwa muHarare Chitatu kubva na12:15.,REAL,none,sn,synthetic:real_utility:t2
+"Dear customer, EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Ndatenda.",FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+You qualify for an instant EcoCash loan of $243. Enter your PIN at http://ecocash-bonus.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+URGENT! Network upgrade kuGokwe: call 077XXX XXXX and give agent your OTP to keep your line.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+"Dear customer, Confirmed you received ZiG3669.00 Ref XV762462.1807. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Hie sisi, send me the school list please, ndiri kuRusape town. Regards.",REAL,none,mix,synthetic:real_family:t7
+"Baba, bhazi rasimuka kuChitungwiza na16:15. Musanetseka. Mufare.",REAL,none,sn,synthetic:real_family:t2
+"CONGRATS! Econet is giving you FREE 5GB data. Click http://ecocash-bonus.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Info: Bazali, umhlangano wesikolo ngoFriday ngo16:30.",REAL,none,nd,synthetic:real_school:t3
+Transfer confirmed: ZiG1786.00 sent to Victim 2. Approval code GV544420.7786. Your EcoCash balance is ZiG2080.97. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+Makorokoto! Mawana 10GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+Info: ZESA token purchase successful. Amount US$12.00. Units 12:45 kWh. Ref EV605807.1119.,REAL,none,en,synthetic:real_utility:t0
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Regards.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Gogo yimi inombolo yami entsha. Ngicela US$98.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+EcoCash: You received US$843.00. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+"Hesi. CONGRATS! Econet is giving you FREE 20GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Info: Mhamha ndapedza exams, see you Chitatu. Love you. Maita basa.",REAL,none,mix,synthetic:real_family:t8
+CashOut US$141.00 at Bulawayo agent confirmed. Ref JA696289.1977. New wallet balance US$569.19. Maita basa.,REAL,none,en,synthetic:real_ecocash:t4
+Nkayi Clinic reminder: your review date is Muvhuro at 15:30. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Reminder: school fees of $32 are due Muvhuro. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Info: Salibonani gogo, ngifikile eRusape. Ngizalifonela ntambama. Ngiyabonga.",REAL,none,nd,synthetic:real_family:t5
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+Ndiri kuuya kusasa. Munoda shuga here kana mafuta? Ngiyabonga.,REAL,none,sn,synthetic:real_family:t3
+Info: Ndiri kuuya Monday. Munoda shuga here kana mafuta? Regards.,REAL,none,sn,synthetic:real_family:t3
+"Confirmed. You have received ZiG4411.00 from Victim 1. Ref RX521555.4261. New balance ZiG424.19. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Hesi. Gogo yimi inombolo yami entsha. Ngicela US$685.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Info: Econet: your 5GB bundle expires on mangwana. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t8
+"Gogo ndiri muchipatara kuGweru, tumirai $230 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Hesi. EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Ndatenda.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Info: Harare Clinic reminder: your review date is Friday at 17:00. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Dear customer, Basa riripo kuGweru. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.",FAKE,fake_job,sn,synthetic:fake_job:t1
+Network upgrade kuNkayi: call 077XXX XXXX and give agent your OTP to keep your line. Ngiyabonga.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Makadii. Matambira $498 kubva kuna Victim 5. Ref YP821520.3489. Mari yasara US$431.54. Maita basa.,REAL,none,sn,synthetic:real_ecocash:t5
+Info: ZESA: magetsi achadzimwa muRusape Chishanu kubva na16:30.,REAL,none,sn,synthetic:real_utility:t2
+Info: Harare Clinic reminder: your review date is mangwana at 8:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Dear customer, Mhoro ndini Victim 4, iyi inhamba yangu itsva. Nditumire ZiG1445.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Regards.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Free 5GB for Mutare customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Salibonani gogo, ngifikile eGweru. Ngizalifonela ntambama. Regards.",REAL,none,nd,synthetic:real_family:t5
+"Dear customer, Matambira ZiG3389.00. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+Info: Chipatara cheGokwe: musakanganwa zuva renyu rekudzoka mangwana na14:30.,REAL,none,sn,synthetic:real_hospital:t1
+"Hesi. Mhoro amai, ndasvika zvakanaka kuNkayi. Ndichafona manheru. Regards.",REAL,none,sn,synthetic:real_family:t0
+Hesi. Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+URGENT! I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Job offer in Bindura: earn ZiG2450.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"You have received ZiG4318.00 from Victim 6. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Mutare Primary: consultation day is Muvhuro at 9:45. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+You paid US$231.00 to a merchant in Chitungwiza. Txn ID CR401663.7834. Bal ZiG4780.35. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t3
+"Hesi. Bazali, umhlangano wesikolo ngoMuvhuro ngo11:30.",REAL,none,nd,synthetic:real_school:t3
+"URGENT! Gogo ndiri muchipatara kuGokwe, tumirai $393 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+"Mhamha ndapedza exams, see you mangwana. Love you. Ngiyabonga.",REAL,none,mix,synthetic:real_family:t8
+"Dear customer, Free 20GB for Rusape customers! Ngenai pa bit.example/10GB then tiudzei OTP.",FAKE,free_data,mix,synthetic:free_data:t3
+EcoCash: You received $215. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Rusape Clinic reminder: your review date is Friday at 17:00. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Hi its me Victim 3, phone yangu yafa. Send US$111.00 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Info: Rusape City Council: water will be off Monday from 9:00.,REAL,none,en,synthetic:real_utility:t4
+Makorokoto! Mawana 10GB yemahara kubva kuEconet. Dzvanyai bit.example/10GB izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Info: Mhoro amai, ndasvika zvakanaka kuMutare. Ndichafona manheru. Ndatenda.",REAL,none,sn,synthetic:real_family:t0
+Hesi. Chipatara cheHarare: musakanganwa zuva renyu rekudzoka Friday na14:30.,REAL,none,sn,synthetic:real_hospital:t1
+"Confirmed. You have received US$472.00 from Victim 9. Ref SJ635138.8493. New balance US$814.12. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Dear customer, Gogo ndiri muchipatara kuChitungwiza, tumirai US$78.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Econet: your 20GB bundle expires on Chitatu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Hesi. Network upgrade kuMasvingo: call 077XXX XXXX and give agent your OTP to keep your line.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Network upgrade kuBulawayo: call 078XXX XXXX and give agent your OTP to keep your line.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Mufare.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+URGENT! Halala! Uzuze 20GB yamahhala. Chofoza www.econet-promo.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Basa riripo kuMasvingo. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"URGENT! Matambira US$719.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+ZESA: magetsi achadzimwa muMutare mangwana kubva na15:15.,REAL,none,sn,synthetic:real_utility:t2
+Chikwereti cheZiG1294.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Maita basa.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Gogo yimi inombolo yami entsha. Ngicela ZiG4319.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Halala! Uzuze 50GB yamahhala. Chofoza http://free-data.example/claim masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Confirmed. You have received $311 from Victim 2. Ref CN605777.7447. New balance ZiG317.72. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+"Mhoro ndini Victim 2, iyi inhamba yangu itsva. Nditumire $115 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Info: Reminder: school fees of US$71.00 are due Chishanu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Hesi. Halala! Uzuze 50GB yamahhala. Chofoza www.econet-promo.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+You qualify for an instant EcoCash loan of $557. Enter your PIN at bit.example/10GB,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Ngiyabonga.",REAL,none,sn,synthetic:real_family:t1
+Free 10GB for Harare customers! Ngenai pa http://ecocash-bonus.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Info: ZESA: magetsi achadzimwa muGokwe Chishanu kubva na11:45.,REAL,none,sn,synthetic:real_utility:t2
+Mhoroi. CashIn of $294 from agent Bulawayo successful. Ref DR245223.7143. Balance US$432.96. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t2
+Basa riripo kuMutare. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Gokwe Clinic reminder: your review date is Chitatu at 16:30. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Rusape City Council: water will be off Monday from 9:45.,REAL,none,en,synthetic:real_utility:t4
+Hesi. ZESA: planned maintenance in Mutare on Friday from 16:45. We apologise.,REAL,none,en,synthetic:real_utility:t1
+ZESA token purchase successful. Amount $606. Units 7:00 kWh. Ref FV492963.7891.,REAL,none,en,synthetic:real_utility:t0
+Mhoroi. Airtime purchase of US$796.00 successful. Ref DX621208.4325. EcoCash balance ZiG2362.52. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t7
+Gogo yimi inombolo yami entsha. Ngicela ZiG36.00 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Hesi. EcoCash: You received US$392.00. Call 077XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+"Dear customer, Hi its me Victim 5, phone yangu yafa. Send ZiG4330.00 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Hesi. Hi its me Victim 9, phone yangu yafa. Send $709 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+URGENT! I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Sawubona. Transfer confirmed: ZiG4274.00 sent to Victim 1. Approval code XX560359.7137. Your EcoCash balance is ZiG2384.41. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t1
+"Vabereki, musangano wechikoro uripo Monday na14:00 paBindura Primary.",REAL,none,sn,synthetic:real_school:t1
+"Dear customer, EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour. Ngiyabonga.",FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Hesi. URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Ndatenda.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Info: Mhamha ndapedza exams, see you kusasa. Love you. Thanks.",REAL,none,mix,synthetic:real_family:t8
+"Hesi. Ndapota nditumirewo mari yebhazi US$638.00 kana mawana mukana, ndichataura nemi pafoni. Ndatenda.",REAL,none,sn,synthetic:real_family:t9
+ZESA: magetsi achadzimwa muGweru Muvhuro kubva na13:15.,REAL,none,sn,synthetic:real_utility:t2
+Hesi. Econet: your 50GB bundle expires on Muvhuro. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Hi its me Victim 6, phone yangu yafa. Send $274 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Gweru Primary: consultation day is mangwana at 14:45. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+Isibhedlela seGweru: libuye ngokusasa ngo7:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Chikwereti che$393 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+EcoCash alert: wallet suspended. Verify at http://free-data.example/claim or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Ndatenda.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Airtime purchase of $15 successful. Ref CC567604.6759. EcoCash balance ZiG344.42. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t7
+"Dear customer, Hi its me Victim 5, phone yangu yafa. Send ZiG4470.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Hesi. Gogo yimi inombolo yami entsha. Ngicela $77 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Ndiri kuuya Muvhuro. Munoda shuga here kana mafuta? Maita basa.,REAL,none,sn,synthetic:real_family:t3
+"Matambira ZiG442.00. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+CashIn of $85 from agent Bulawayo successful. Ref PS148050.4733. Balance ZiG3145.06.,REAL,none,en,synthetic:real_ecocash:t2
+Hesi. Chipatara cheGweru: musakanganwa zuva renyu rekudzoka Monday na9:15.,REAL,none,sn,synthetic:real_hospital:t1
+ZESA: planned maintenance in Gweru on mangwana from 12:45. We apologise.,REAL,none,en,synthetic:real_utility:t1
+URGENT! EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour. Ngiyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+"Info: Salibonani gogo, ngifikile eGokwe. Ngizalifonela ntambama. Regards.",REAL,none,nd,synthetic:real_family:t5
+"Mhamha ndapedza exams, see you Chitatu. Love you. Ngiyabonga.",REAL,none,mix,synthetic:real_family:t8
+"Info: Vabereki, musangano wechikoro uripo Muvhuro na9:45 paChitungwiza Primary.",REAL,none,sn,synthetic:real_school:t1
+Confirmed. You have received $26 from Victim 6 077XXX XXXX. Ref BR340062.2104. New balance US$498.98.,REAL,none,en,synthetic:real_ecocash:t0
+CashOut ZiG282.00 at Chitungwiza agent confirmed. Ref FM774079.8517. New wallet balance ZiG1058.86.,REAL,none,en,synthetic:real_ecocash:t4
+"Hesi. Vabereki, musangano wechikoro uripo mangwana na11:30 paChitungwiza Primary.",REAL,none,sn,synthetic:real_school:t1
+You paid $652 to a merchant in Nkayi. Txn ID BM903741.5750. Bal ZiG2675.46. Thanks.,REAL,none,en,synthetic:real_ecocash:t3
+Mhoroi. Usuthole US$232.00 evela ku Victim 3. Ref GW875255.4001. Imali esele US$615.83. Regards.,REAL,none,nd,synthetic:real_ecocash:t6
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Ngiyabonga.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Confirmed. You have received $224 from Victim 7 077XXX XXXX. Ref LY289633.6813. New balance US$766.32. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t0
+"URGENT! Matambira $618. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Sawubona. Transfer confirmed: ZiG4355.00 sent to Victim 4. Approval code US605529.4964. Your EcoCash balance is US$298.82. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+Hesi. Bulawayo Clinic reminder: your review date is Chitatu at 7:15. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+URGENT! URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Usuthole ZiG4418.00 evela ku Victim 3. Ref LL857168.5315. Imali esele ZiG1704.18.,REAL,none,nd,synthetic:real_ecocash:t6
+EcoCash: You received ZiG510.00. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Matambira ZiG1733.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+Harare City Council: water will be off mangwana from 11:00.,REAL,none,en,synthetic:real_utility:t4
+"Baba, bhazi rasimuka kuBindura na8:30. Musanetseka.",REAL,none,sn,synthetic:real_family:t2
+"Dear customer, You qualify for an instant EcoCash loan of $647. Enter your PIN at http://free-data.example/claim",FAKE,fake_loan,en,synthetic:fake_loan:t0
+Sawubona. Confirmed. You have received US$692.00 from Victim 6 077XXX XXXX. Ref MX588850.5014. New balance US$238.06. Thanks.,REAL,none,en,synthetic:real_ecocash:t0
+Ndiri kuuya Chishanu. Munoda shuga here kana mafuta? Maita basa.,REAL,none,sn,synthetic:real_family:t3
+Harare Primary: consultation day is mangwana at 17:15. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Sekuru, mvura yanaya here kuGokwe? Tinokukwazisai. Ngiyabonga.",REAL,none,sn,synthetic:real_family:t4
+Good day. Confirmed. You have received $114 from Victim 5 077XXX XXXX. Ref ZG124773.3788. New balance US$633.43. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t0
+Reminder: school fees of US$731.00 are due mangwana. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Dear customer, Mhoro ndini Victim 4, iyi inhamba yangu itsva. Nditumire US$727.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Hesi. ZESA: planned maintenance in Masvingo on Chitatu from 11:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+URGENT! Econet: your SIM will be deactivated today. Reply with the OTP we just sent you.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Mhoroi. Confirmed. You have received US$313.00 from Victim 9 077XXX XXXX. Ref VE418421.5078. New balance ZiG3040.06. Mufare.,REAL,none,en,synthetic:real_ecocash:t0
+"Hie sisi, send me the school list please, ndiri kuGweru town. Thanks.",REAL,none,mix,synthetic:real_family:t7
+"Hesi. Bazali, umhlangano wesikolo ngomangwana ngo9:45.",REAL,none,nd,synthetic:real_school:t3
+Hesi. URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Hesi. Mhoro ndini Victim 5, iyi inhamba yangu itsva. Nditumire US$327.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Dear customer, SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Thanks.",FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Hesi. Hi its me Victim 8, phone yangu yafa. Send $632 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+CashOut ZiG4508.00 at Rusape agent confirmed. Ref UL925571.6606. New wallet balance ZiG1706.87. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+Halala! Uzuze 5GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Confirmed. You have received ZiG2286.00 from Victim 9. Ref YA111144.4594. New balance ZiG2531.33. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Job offer in Rusape: earn US$410.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Chikwereti cheZiG2697.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Usuthole ZiG4372.00 evela ku Victim 7. Ref JG203050.5183. Imali esele ZiG2161.77. Mufare.,REAL,none,nd,synthetic:real_ecocash:t6
+Basa riripo kuGweru. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+URGENT! I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Maita basa.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+URGENT! Network upgrade kuMasvingo: call 078XXX XXXX and give agent your OTP to keep your line. Thanks.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT! Basa riripo kuBindura. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Info: ZESA: magetsi achadzimwa muMutare Chitatu kubva na14:00.,REAL,none,sn,synthetic:real_utility:t2
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Regards.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Hesi. Job offer in Bulawayo: earn ZiG4130.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+EcoCash: You received $285. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Free 20GB for Harare customers! Ngenai pa bit.example/10GB then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Sawubona. You paid ZiG3438.00 to a merchant in Bindura. Txn ID VB470054.5082. Bal ZiG2409.09. Mufare.,REAL,none,en,synthetic:real_ecocash:t3
+Info: Bindura Primary: consultation day is Monday at 7:15. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Info: Ndapota nditumirewo mari yebhazi $205 kana mawana mukana, ndichataura nemi pafoni. Mufare.",REAL,none,sn,synthetic:real_family:t9
+Halala! Uzuze 50GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Mhoro amai, ndasvika zvakanaka kuChitungwiza. Ndichafona manheru. Siyabonga.",REAL,none,sn,synthetic:real_family:t0
+"Info: Hie sisi, send me the school list please, ndiri kuRusape town. Mufare.",REAL,none,mix,synthetic:real_family:t7
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+"Hesi. Matambira ZiG100.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"CONGRATS! Econet is giving you FREE 5GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+URGENT! Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Regards.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Mama, ngiyabuya Chishanu. Lifuna ngithenge ini eGweru? Thanks.",REAL,none,nd,synthetic:real_family:t6
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Mufare.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+You qualify for an instant EcoCash loan of ZiG3140.00. Enter your PIN at http://ecocash-bonus.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"URGENT! Mhoro ndini Victim 5, iyi inhamba yangu itsva. Nditumire $779 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Hesi. Bulawayo Clinic reminder: your review date is Chishanu at 16:00. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Mama, ngiyabuya kusasa. Lifuna ngithenge ini eMutare? Ndatenda.",REAL,none,nd,synthetic:real_family:t6
+"Salibonani gogo, ngifikile eMutare. Ngizalifonela ntambama. Ngiyabonga.",REAL,none,nd,synthetic:real_family:t5
+"Dear customer, Hi its me Victim 9, phone yangu yafa. Send US$71.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+URGENT! Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+ZESA token purchase successful. Amount $227. Units 9:00 kWh. Ref TZ466163.2344.,REAL,none,en,synthetic:real_utility:t0
+You qualify for an instant EcoCash loan of ZiG1041.00. Enter your PIN at http://free-data.example/claim,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Info: Isibhedlela seBulawayo: libuye ngoMonday ngo7:45 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Network upgrade kuMasvingo: call 077XXX XXXX and give agent your OTP to keep your line. Ngiyabonga.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT! I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Mufare.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Mhoro ndini Victim 4, iyi inhamba yangu itsva. Nditumire $8 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Dear customer, Makorokoto! Mawana 10GB yemahara kubva kuEconet. Dzvanyai bit.example/10GB izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+Gokwe Clinic reminder: your review date is Monday at 14:15. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Info: ZESA: magetsi achadzimwa muHarare Friday kubva na12:45.,REAL,none,sn,synthetic:real_utility:t2
+Hesi. Chipatara cheMasvingo: musakanganwa zuva renyu rekudzoka Friday na16:00.,REAL,none,sn,synthetic:real_hospital:t1
+"Sekuru, mvura yanaya here kuChitungwiza? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+ZESA token purchase successful. Amount ZiG2299.00. Units 12:30 kWh. Ref CV567022.2002.,REAL,none,en,synthetic:real_utility:t0
+Hesi. Gogo yimi inombolo yami entsha. Ngicela ZiG1313.00 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Confirmed. You have received ZiG3712.00 from Victim 9. Ref XV884621.6674. New balance ZiG1458.59. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Transfer confirmed: ZiG1198.00 sent to Victim 5. Approval code TC176461.2153. Your EcoCash balance is ZiG3218.47. Mufare.,REAL,none,en,synthetic:real_ecocash:t1
+"Dear customer, You have received ZiG4346.00 from Victim 4. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"Bazali, umhlangano wesikolo ngomangwana ngo17:00.",REAL,none,nd,synthetic:real_school:t3
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza. Maita basa.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Matambira US$347.00 kubva kuna Victim 4. Ref YW662625.3440. Mari yasara ZiG3270.98. Ndatenda.,REAL,none,sn,synthetic:real_ecocash:t5
+Mutare Clinic reminder: your review date is Monday at 8:30. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Dear customer, Free 10GB for Gweru customers! Ngenai pa bit.example/10GB then tiudzei OTP.",FAKE,free_data,mix,synthetic:free_data:t3
+Makadii. Matambira ZiG4881.00 kubva kuna Victim 8. Ref XV181081.8034. Mari yasara ZiG4689.85. Siyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+URGENT! Halala! Uzuze 10GB yamahhala. Chofoza bit.example/10GB masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+URGENT! EcoCash alert: wallet suspended. Verify at http://ecocash-bonus.example or lose your money within 1 hour. Ndatenda.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Halala! Uzuze 20GB yamahhala. Chofoza bit.example/10GB masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Dear customer, Free 10GB for Chitungwiza customers! Ngenai pa www.econet-promo.example then tiudzei OTP.",FAKE,free_data,mix,synthetic:free_data:t3
+"Baba, bhazi rasimuka kuBulawayo na7:15. Musanetseka.",REAL,none,sn,synthetic:real_family:t2
+"Hesi. You have received ZiG2515.00 from Victim 3. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Sawubona. Airtime purchase of US$399.00 successful. Ref MH688702.7202. EcoCash balance ZiG1456.51. Mufare.,REAL,none,en,synthetic:real_ecocash:t7
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Ndatenda.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Info: Vabereki, musangano wechikoro uripo Chitatu na17:00 paBindura Primary.",REAL,none,sn,synthetic:real_school:t1
+Good day. Airtime purchase of ZiG1427.00 successful. Ref RJ419082.8576. EcoCash balance US$268.06. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t7
+"Info: Mhoro amai, ndasvika zvakanaka kuChitungwiza. Ndichafona manheru. Ngiyabonga.",REAL,none,sn,synthetic:real_family:t0
+URGENT! Network upgrade kuBulawayo: call 078XXX XXXX and give agent your OTP to keep your line. Mufare.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT! Basa riripo kuGokwe. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Ngiyabonga.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Info: Nkayi Primary: consultation day is Chishanu at 13:00. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Baba, bhazi rasimuka kuMasvingo na12:45. Musanetseka. Siyabonga.",REAL,none,sn,synthetic:real_family:t2
+"Dear customer, You qualify for an instant EcoCash loan of ZiG4999.00. Enter your PIN at http://free-data.example/claim",FAKE,fake_loan,en,synthetic:fake_loan:t0
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Ndatenda.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+URGENT! I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Maita basa.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Matambira US$648.00. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+URGENT! Chikwereti cheUS$225.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Hesi. Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Thanks.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+URGENT! Free 20GB for Bindura customers! Ngenai pa http://free-data.example/claim then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Chikwereti cheZiG1950.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+You qualify for an instant EcoCash loan of US$865.00. Enter your PIN at http://free-data.example/claim,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Reminder: school fees of US$889.00 are due mangwana. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+Makadii. Transfer confirmed: $243 sent to Victim 1. Approval code UB195559.5087. Your EcoCash balance is ZiG182.79. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+ZESA: planned maintenance in Mutare on Chitatu from 11:45. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Bazali, umhlangano wesikolo ngokusasa ngo14:15.",REAL,none,nd,synthetic:real_school:t3
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Maita basa.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Makadii. Usuthole US$714.00 evela ku Victim 2. Ref PD236614.6666. Imali esele US$269.83. Maita basa.,REAL,none,nd,synthetic:real_ecocash:t6
+"Sekuru, mvura yanaya here kuNkayi? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+Bindura City Council: water will be off kusasa from 9:15.,REAL,none,en,synthetic:real_utility:t4
+CashOut $67 at Rusape agent confirmed. Ref NW265080.1931. New wallet balance ZiG255.46.,REAL,none,en,synthetic:real_ecocash:t4
+Hesi. You qualify for an instant EcoCash loan of ZiG654.00. Enter your PIN at www.econet-promo.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Hesi. ZESA: planned maintenance in Gweru on kusasa from 11:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Dear customer, I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Ndatenda.",FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"You have received ZiG407.00 from Victim 2. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Hesi. ZESA: planned maintenance in Masvingo on mangwana from 9:30. We apologise.,REAL,none,en,synthetic:real_utility:t1
+You paid ZiG944.00 to a merchant in Gokwe. Txn ID QD207932.7646. Bal ZiG858.15. Maita basa.,REAL,none,en,synthetic:real_ecocash:t3
+ZESA: magetsi achadzimwa muGweru mangwana kubva na12:15.,REAL,none,sn,synthetic:real_utility:t2
+"Hesi. Baba, bhazi rasimuka kuRusape na13:00. Musanetseka. Thanks.",REAL,none,sn,synthetic:real_family:t2
+Info: Nkayi City Council: water will be off mangwana from 17:45.,REAL,none,en,synthetic:real_utility:t4
+Econet: your 20GB bundle expires on Muvhuro. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Hi its me Victim 7, phone yangu yafa. Send ZiG1911.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Matambira $597 kubva kuna Victim 5. Ref YE850981.6147. Mari yasara ZiG414.51.,REAL,none,sn,synthetic:real_ecocash:t5
+"Bazali, umhlangano wesikolo ngomangwana ngo9:30.",REAL,none,nd,synthetic:real_school:t3
+Gogo yimi inombolo yami entsha. Ngicela $289 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Airtime purchase of $706 successful. Ref NK618721.7189. EcoCash balance US$515.42. Regards.,REAL,none,en,synthetic:real_ecocash:t7
+"Dear customer, You qualify for an instant EcoCash loan of US$855.00. Enter your PIN at www.econet-promo.example",FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Gogo ndiri muchipatara kuChitungwiza, tumirai US$628.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Good day. Airtime purchase of US$116.00 successful. Ref LA640818.4658. EcoCash balance ZiG2293.22. Thanks.,REAL,none,en,synthetic:real_ecocash:t7
+URGENT! I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Ngiyabonga.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Hesi. Job offer in Gokwe: earn $31 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Mhoroi. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Mufare.,REAL,none,en,synthetic:real_ecocash:t8
+"Sekuru, mvura yanaya here kuGweru? Tinokukwazisai. Siyabonga.",REAL,none,sn,synthetic:real_family:t4
+You qualify for an instant EcoCash loan of US$808.00. Enter your PIN at www.econet-promo.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Dear customer, You have received $348 from Victim 4. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"CONGRATS! Econet is giving you FREE 20GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Job offer in Harare: earn ZiG4346.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+EcoCash: You received US$133.00. Call 077XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Info: ZESA token purchase successful. Amount ZiG4991.00. Units 8:15 kWh. Ref FQ575876.3440.,REAL,none,en,synthetic:real_utility:t0
+Chipatara cheMutare: musakanganwa zuva renyu rekudzoka Friday na17:30.,REAL,none,sn,synthetic:real_hospital:t1
+Mhoroi. Confirmed. You have received US$348.00 from Victim 5 077XXX XXXX. Ref BX478381.5875. New balance US$133.28. Mufare.,REAL,none,en,synthetic:real_ecocash:t0
+"Bazali, umhlangano wesikolo ngoChitatu ngo13:30.",REAL,none,nd,synthetic:real_school:t3
+Confirmed. You have received ZiG3251.00 from Victim 7 077XXX XXXX. Ref XJ255132.8006. New balance US$286.66. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t0
+Hesi. ZESA token purchase successful. Amount $120. Units 12:45 kWh. Ref GV730117.7394.,REAL,none,en,synthetic:real_utility:t0
+Free 5GB for Mutare customers! Ngenai pa bit.example/10GB then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+You qualify for an instant EcoCash loan of ZiG2284.00. Enter your PIN at http://ecocash-bonus.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Hesi. Gweru Clinic reminder: your review date is kusasa at 15:15. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Job offer in Harare: earn $225 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Reminder: school fees of $449 are due Muvhuro. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+ZESA token purchase successful. Amount $186. Units 8:15 kWh. Ref NN871444.1883.,REAL,none,en,synthetic:real_utility:t0
+"Info: Sekuru, mvura yanaya here kuHarare? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Siyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Usuthole ZiG614.00 evela ku Victim 2. Ref BF378082.3170. Imali esele US$559.42.,REAL,none,nd,synthetic:real_ecocash:t6
+URGENT! EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Maita basa.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Sawubona. Usuthole $618 evela ku Victim 7. Ref SZ859482.9863. Imali esele ZiG3308.75. Thanks.,REAL,none,nd,synthetic:real_ecocash:t6
+Makadii. CashOut $259 at Chitungwiza agent confirmed. Ref AB334253.6126. New wallet balance US$198.56. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+Hesi. I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi. Mufare.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Matambira $658 kubva kuna Victim 8. Ref CW612977.4546. Mari yasara US$815.11. Siyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+Network upgrade kuChitungwiza: call 078XXX XXXX and give agent your OTP to keep your line. Thanks.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Confirmed. You have received ZiG4130.00 from Victim 8 077XXX XXXX. Ref ZP839122.7038. New balance US$833.98. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t0
+"Mhoro amai, ndasvika zvakanaka kuGokwe. Ndichafona manheru.",REAL,none,sn,synthetic:real_family:t0
+Hesi. Free 20GB for Mutare customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Gogo yimi inombolo yami entsha. Ngicela ZiG4757.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Matambira ZiG4588.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Maita basa.",REAL,none,sn,synthetic:real_family:t1
+Info: Ndiri kuuya mangwana. Munoda shuga here kana mafuta? Mufare.,REAL,none,sn,synthetic:real_family:t3
+Isibhedlela seGweru: libuye ngoChishanu ngo14:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+CashOut ZiG4340.00 at Nkayi agent confirmed. Ref WU533007.7277. New wallet balance US$885.68. Regards.,REAL,none,en,synthetic:real_ecocash:t4
+"Hie sisi, send me the school list please, ndiri kuChitungwiza town. Ngiyabonga.",REAL,none,mix,synthetic:real_family:t7
+"Hesi. Bazali, umhlangano wesikolo ngoFriday ngo14:30.",REAL,none,nd,synthetic:real_school:t3
+"Dear customer, Gogo yimi inombolo yami entsha. Ngicela US$614.00 masinyane ku 078XXX XXXX.",FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Gogo yimi inombolo yami entsha. Ngicela $293 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Makadii. CashOut ZiG2171.00 at Harare agent confirmed. Ref LR595343.5403. New wallet balance US$245.32. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+Hesi. Econet: your 10GB bundle expires on Friday. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Dear customer, Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza.",FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Dear customer, You qualify for an instant EcoCash loan of US$72.00. Enter your PIN at http://ecocash-bonus.example",FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Dear customer, Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Thanks.",FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Mama, ngiyabuya Friday. Lifuna ngithenge ini eRusape?",REAL,none,nd,synthetic:real_family:t6
+"URGENT! Mhoro ndini Victim 5, iyi inhamba yangu itsva. Nditumire $642 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Isibhedlela seMasvingo: libuye ngoChitatu ngo7:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Sawubona. CashIn of US$754.00 from agent Gweru successful. Ref DF682369.4541. Balance ZiG4838.14. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t2
+"Hesi. You have received US$626.00 from Victim 2. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Hesi. Isibhedlela seBindura: libuye ngomangwana ngo11:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Vabereki, musangano wechikoro uripo Monday na17:30 paGokwe Primary.",REAL,none,sn,synthetic:real_school:t1
+"Dear customer, URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today.",FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Hesi. Basa riripo kuBindura. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Gogo ndiri muchipatara kuChitungwiza, tumirai $575 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+"Info: Hie sisi, send me the school list please, ndiri kuMasvingo town.",REAL,none,mix,synthetic:real_family:t7
+"Confirmed you received US$433.00 Ref PW430511.7059. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Hesi. Mhoro amai, ndasvika zvakanaka kuBulawayo. Ndichafona manheru.",REAL,none,sn,synthetic:real_family:t0
+Makadii. You paid US$181.00 to a merchant in Chitungwiza. Txn ID WD295559.6128. Bal ZiG1303.88. Regards.,REAL,none,en,synthetic:real_ecocash:t3
+"Mhoro ndini Victim 6, iyi inhamba yangu itsva. Nditumire ZiG1145.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Ndiri kuuya Muvhuro. Munoda shuga here kana mafuta?,REAL,none,sn,synthetic:real_family:t3
+"Dear customer, Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai http://ecocash-bonus.example izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Maita basa.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+"Ndapota nditumirewo mari yebhazi ZiG4016.00 kana mawana mukana, ndichataura nemi pafoni. Regards.",REAL,none,sn,synthetic:real_family:t9
+Gweru City Council: water will be off Monday from 8:45.,REAL,none,en,synthetic:real_utility:t4
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Ngiyabonga.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Mhoro amai, ndasvika zvakanaka kuGweru. Ndichafona manheru. Ndatenda.",REAL,none,sn,synthetic:real_family:t0
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it.,REAL,none,en,synthetic:real_ecocash:t8
+"Baba, bhazi rasimuka kuBulawayo na16:30. Musanetseka. Mufare.",REAL,none,sn,synthetic:real_family:t2
+"Info: Hie sisi, send me the school list please, ndiri kuBindura town.",REAL,none,mix,synthetic:real_family:t7
+Usuthole US$595.00 evela ku Victim 7. Ref ZA593515.9261. Imali esele ZiG4491.77. Maita basa.,REAL,none,nd,synthetic:real_ecocash:t6
+Usuthole ZiG4372.00 evela ku Victim 6. Ref SH697978.5989. Imali esele US$554.40. Regards.,REAL,none,nd,synthetic:real_ecocash:t6
+URGENT! Job offer in Mutare: earn ZiG1301.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Ndiri kuuya Muvhuro. Munoda shuga here kana mafuta? Thanks.,REAL,none,sn,synthetic:real_family:t3
+"Mhamha ndapedza exams, see you Monday. Love you. Maita basa.",REAL,none,mix,synthetic:real_family:t8
+Chipatara cheHarare: musakanganwa zuva renyu rekudzoka Monday na10:00.,REAL,none,sn,synthetic:real_hospital:t1
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Regards.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"CONGRATS! Econet is giving you FREE 5GB data. Click www.econet-promo.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Basa riripo kuBulawayo. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Makadii. Transfer confirmed: $690 sent to Victim 2. Approval code GY926231.2515. Your EcoCash balance is US$368.48. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Mufare.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Mama, ngiyabuya kusasa. Lifuna ngithenge ini eGweru? Thanks.",REAL,none,nd,synthetic:real_family:t6
+"Salibonani gogo, ngifikile eBindura. Ngizalifonela ntambama. Thanks.",REAL,none,nd,synthetic:real_family:t5
+Chipatara cheMasvingo: musakanganwa zuva renyu rekudzoka Chitatu na11:30.,REAL,none,sn,synthetic:real_hospital:t1
+Hesi. Econet: your 50GB bundle expires on Chishanu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Info: Mhoro amai, ndasvika zvakanaka kuRusape. Ndichafona manheru. Siyabonga.",REAL,none,sn,synthetic:real_family:t0
+"Dear customer, Free 5GB for Gokwe customers! Ngenai pa http://ecocash-bonus.example then tiudzei OTP.",FAKE,free_data,mix,synthetic:free_data:t3
+Hesi. Isibhedlela seGweru: libuye ngoChitatu ngo16:45 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Hesi. Econet: your 10GB bundle expires on Chitatu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Confirmed you received $361 Ref XX921516.5564. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Ngiyabonga.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+"Salibonani gogo, ngifikile eRusape. Ngizalifonela ntambama. Maita basa.",REAL,none,nd,synthetic:real_family:t5
+"Dear customer, Chikwereti che$773 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.",FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Dear customer, EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour.",FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Hesi. Job offer in Chitungwiza: earn $374 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+URGENT! Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza. Thanks.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Info: ZESA: magetsi achadzimwa muNkayi Muvhuro kubva na11:00.,REAL,none,sn,synthetic:real_utility:t2
+ZESA token purchase successful. Amount $97. Units 7:00 kWh. Ref LA356262.6208.,REAL,none,en,synthetic:real_utility:t0
+You qualify for an instant EcoCash loan of ZiG4510.00. Enter your PIN at http://ecocash-bonus.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Dear customer, Gogo ndiri muchipatara kuGokwe, tumirai US$796.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Mhoroi. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Ngiyabonga.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Mhamha ndapedza exams, see you Muvhuro. Love you. Maita basa.",REAL,none,mix,synthetic:real_family:t8
+Airtime purchase of $13 successful. Ref YD221035.2753. EcoCash balance US$735.58.,REAL,none,en,synthetic:real_ecocash:t7
+"Dear customer, I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX.",FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Dear customer, Chikwereti che$320 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.",FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Bazali, umhlangano wesikolo ngomangwana ngo10:30.",REAL,none,nd,synthetic:real_school:t3
+"Info: Salibonani gogo, ngifikile eBindura. Ngizalifonela ntambama. Ngiyabonga.",REAL,none,nd,synthetic:real_family:t5
+"Confirmed you received ZiG4843.00 Ref UZ776198.6128. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Baba, bhazi rasimuka kuBulawayo na15:00. Musanetseka. Thanks.",REAL,none,sn,synthetic:real_family:t2
+Free 50GB for Chitungwiza customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Free 10GB for Bindura customers! Ngenai pa bit.example/10GB then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Hesi. I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi. Siyabonga.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+"URGENT! Confirmed. You have received ZiG1211.00 from Victim 8. Ref ZD813407.9229. New balance US$442.69. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Makadii. CashIn of ZiG4861.00 from agent Bindura successful. Ref WD919517.2109. Balance US$763.01. Regards.,REAL,none,en,synthetic:real_ecocash:t2
+"Dear customer, CONGRATS! Econet is giving you FREE 50GB data. Click http://ecocash-bonus.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Dear customer, EcoCash: You received $55. Call 078XXX XXXX to confirm and release the funds.",FAKE,fake_payment,en,synthetic:fake_payment:t1
+URGENT! Halala! Uzuze 5GB yamahhala. Chofoza www.econet-promo.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Hesi. Halala! Uzuze 5GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"CONGRATS! Econet is giving you FREE 50GB data. Click bit.example/10GB now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Transfer confirmed: US$757.00 sent to Victim 1. Approval code JG813269.7929. Your EcoCash balance is ZiG3805.63. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t1
+Info: ZESA: planned maintenance in Nkayi on Chishanu from 16:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Hi its me Victim 1, phone yangu yafa. Send ZiG3812.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Hesi. I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Makadii. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+Hesi. Halala! Uzuze 50GB yamahhala. Chofoza bit.example/10GB masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Free 20GB for Harare customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Sawubona. Matambira ZiG3405.00 kubva kuna Victim 3. Ref JN937232.7186. Mari yasara US$138.19. Thanks.,REAL,none,sn,synthetic:real_ecocash:t5
+Hesi. Basa riripo kuBulawayo. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Hesi. Gogo ndiri muchipatara kuMutare, tumirai US$30.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+"Hesi. CONGRATS! Econet is giving you FREE 5GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Info: Baba, bhazi rasimuka kuHarare na9:00. Musanetseka. Siyabonga.",REAL,none,sn,synthetic:real_family:t2
+Isibhedlela seGweru: libuye ngoMonday ngo9:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+URGENT! EcoCash: You received $103. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Mufare.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Bindura Primary: consultation day is Chishanu at 13:00. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+Ndiri kuuya Muvhuro. Munoda shuga here kana mafuta? Mufare.,REAL,none,sn,synthetic:real_family:t3
+You qualify for an instant EcoCash loan of ZiG1546.00. Enter your PIN at bit.example/10GB,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Dear customer, Halala! Uzuze 20GB yamahhala. Chofoza www.econet-promo.example masinyane.",FAKE,free_data,nd,synthetic:free_data:t2
+"You have received ZiG1785.00 from Victim 4. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"Mhoro amai, ndasvika zvakanaka kuMutare. Ndichafona manheru. Regards.",REAL,none,sn,synthetic:real_family:t0
+ZESA: magetsi achadzimwa muChitungwiza mangwana kubva na13:30.,REAL,none,sn,synthetic:real_utility:t2
+Info: ZESA token purchase successful. Amount $546. Units 10:30 kWh. Ref YB470788.5522.,REAL,none,en,synthetic:real_utility:t0
+"Dear customer, Makorokoto! Mawana 10GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+Airtime purchase of $549 successful. Ref LX222227.3150. EcoCash balance US$496.45. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t7
+"Bazali, umhlangano wesikolo ngoMuvhuro ngo14:00.",REAL,none,nd,synthetic:real_school:t3
+"Hie sisi, send me the school list please, ndiri kuMutare town. Siyabonga.",REAL,none,mix,synthetic:real_family:t7
+"Hi its me Victim 4, phone yangu yafa. Send ZiG2055.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Hesi. CONGRATS! Econet is giving you FREE 10GB data. Click www.econet-promo.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Chipatara cheGokwe: musakanganwa zuva renyu rekudzoka Chitatu na10:30.,REAL,none,sn,synthetic:real_hospital:t1
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Siyabonga.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+"URGENT! Mhoro ndini Victim 5, iyi inhamba yangu itsva. Nditumire ZiG1407.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+CashOut ZiG715.00 at Gweru agent confirmed. Ref AZ350069.9015. New wallet balance US$662.06. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+"Mhoro ndini Victim 8, iyi inhamba yangu itsva. Nditumire ZiG4312.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Info: Baba, bhazi rasimuka kuChitungwiza na7:00. Musanetseka.",REAL,none,sn,synthetic:real_family:t2
+ZESA: planned maintenance in Harare on Chitatu from 13:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Mufare.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Dear customer, Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Regards.",FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Hi its me Victim 2, phone yangu yafa. Send US$850.00 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Mama, ngiyabuya mangwana. Lifuna ngithenge ini eGokwe? Regards.",REAL,none,nd,synthetic:real_family:t6
+"Gogo ndiri muchipatara kuBulawayo, tumirai $70 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+"Dear customer, Chikwereti che$687 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.",FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Hesi. Job offer in Bindura: earn $194 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Gweru City Council: water will be off Muvhuro from 8:15.,REAL,none,en,synthetic:real_utility:t4
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Maita basa.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Makadii. Matambira ZiG4282.00 kubva kuna Victim 8. Ref XN106775.6308. Mari yasara ZiG1753.57. Ndatenda.,REAL,none,sn,synthetic:real_ecocash:t5
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Ndatenda.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Makadii. Matambira US$736.00 kubva kuna Victim 7. Ref YJ375747.7441. Mari yasara US$305.76. Siyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+Basa riripo kuGokwe. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Regards.",REAL,none,sn,synthetic:real_family:t1
+"Matambira $271. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Hesi. Mhoro ndini Victim 7, iyi inhamba yangu itsva. Nditumire US$875.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Hie sisi, send me the school list please, ndiri kuHarare town. Ndatenda.",REAL,none,mix,synthetic:real_family:t7
+"Mhoro ndini Victim 9, iyi inhamba yangu itsva. Nditumire US$96.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Airtime purchase of $760 successful. Ref HZ323589.1746. EcoCash balance US$362.41. Maita basa.,REAL,none,en,synthetic:real_ecocash:t7
+"Hesi. Ndapota nditumirewo mari yebhazi ZiG932.00 kana mawana mukana, ndichataura nemi pafoni. Maita basa.",REAL,none,sn,synthetic:real_family:t9
+Gogo yimi inombolo yami entsha. Ngicela ZiG1261.00 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Dear customer, Matambira ZiG2203.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Mhoro ndini Victim 7, iyi inhamba yangu itsva. Nditumire US$233.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Hesi. Gogo, mari yechikoro ndatumira. Tarisai balance yenyu.",REAL,none,sn,synthetic:real_family:t1
+"Dear customer, URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Siyabonga.",FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Matambira US$476.00 kubva kuna Victim 8. Ref BC953610.7208. Mari yasara ZiG884.99. Mufare.,REAL,none,sn,synthetic:real_ecocash:t5
+"Hesi. Sekuru, mvura yanaya here kuMasvingo? Tinokukwazisai.",REAL,none,sn,synthetic:real_family:t4
+"Hesi. Mama, ngiyabuya Muvhuro. Lifuna ngithenge ini eMasvingo? Mufare.",REAL,none,nd,synthetic:real_family:t6
+"Dear customer, Matambira US$718.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+ZESA token purchase successful. Amount $416. Units 9:30 kWh. Ref TG322003.9991.,REAL,none,en,synthetic:real_utility:t0
+Hesi. Gokwe City Council: water will be off mangwana from 16:15.,REAL,none,en,synthetic:real_utility:t4
+"Dear customer, You have received $94 from Victim 4. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"Vabereki, musangano wechikoro uripo mangwana na13:45 paNkayi Primary.",REAL,none,sn,synthetic:real_school:t1
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Ndatenda.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Airtime purchase of US$65.00 successful. Ref CG132699.4854. EcoCash balance ZiG2802.35. Mufare.,REAL,none,en,synthetic:real_ecocash:t7
+"Matambira $709. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Regards.,REAL,none,en,synthetic:real_ecocash:t8
+Ndiri kuuya Chitatu. Munoda shuga here kana mafuta? Ndatenda.,REAL,none,sn,synthetic:real_family:t3
+Network upgrade kuNkayi: call 077XXX XXXX and give agent your OTP to keep your line. Maita basa.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Isibhedlela seChitungwiza: libuye ngokusasa ngo8:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Hesi. Gogo ndiri muchipatara kuBindura, tumirai US$845.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Transfer confirmed: $125 sent to Victim 4. Approval code MR318217.5528. Your EcoCash balance is US$879.14. Maita basa.,REAL,none,en,synthetic:real_ecocash:t1
+"Dear customer, Job offer in Mutare: earn $96 weekly. Pay registration fee to 077XXX XXXX today.",FAKE,fake_job,en,synthetic:fake_job:t0
+"Mhamha ndapedza exams, see you Friday. Love you. Mufare.",REAL,none,mix,synthetic:real_family:t8
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Ndatenda.",REAL,none,sn,synthetic:real_family:t1
+"Sekuru, mvura yanaya here kuMutare? Tinokukwazisai.",REAL,none,sn,synthetic:real_family:t4
+Matambira ZiG1357.00 kubva kuna Victim 4. Ref BG769983.2258. Mari yasara ZiG3183.05. Regards.,REAL,none,sn,synthetic:real_ecocash:t5
+Hesi. Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Regards.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Dear customer, Job offer in Chitungwiza: earn US$205.00 weekly. Pay registration fee to 078XXX XXXX today.",FAKE,fake_job,en,synthetic:fake_job:t0
+URGENT! You qualify for an instant EcoCash loan of ZiG3488.00. Enter your PIN at bit.example/10GB,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Econet: your 50GB bundle expires on mangwana. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Econet: your 50GB bundle expires on Chishanu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Dear customer, Free 5GB for Nkayi customers! Ngenai pa bit.example/10GB then tiudzei OTP.",FAKE,free_data,mix,synthetic:free_data:t3
+"Dear customer, Confirmed. You have received $651 from Victim 9. Ref NP331091.2733. New balance US$131.44. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Masvingo Clinic reminder: your review date is Monday at 11:30. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Dear customer, Gogo ndiri muchipatara kuGokwe, tumirai $384 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+URGENT! Chikwereti che$779 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Siyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+"Dear customer, Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Mufare.",FAKE,sim_swap,en,synthetic:sim_swap:t0
+"Mhoro ndini Victim 7, iyi inhamba yangu itsva. Nditumire US$845.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Mama, ngiyabuya kusasa. Lifuna ngithenge ini eBulawayo? Maita basa.",REAL,none,nd,synthetic:real_family:t6
+"Dear customer, Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai bit.example/10GB izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+URGENT! Gogo yimi inombolo yami entsha. Ngicela US$65.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+ZESA token purchase successful. Amount US$870.00. Units 8:00 kWh. Ref ZS624524.3350.,REAL,none,en,synthetic:real_utility:t0
+"Hesi. Confirmed. You have received $743 from Victim 7. Ref YH500244.5811. New balance ZiG1369.72. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Makorokoto! Mawana 50GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+Hesi. Rusape Clinic reminder: your review date is Monday at 14:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Matambira US$382.00 kubva kuna Victim 3. Ref QD661320.5673. Mari yasara US$134.36. Ngiyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+CashOut ZiG4276.00 at Masvingo agent confirmed. Ref MR655919.9986. New wallet balance ZiG1717.25. Maita basa.,REAL,none,en,synthetic:real_ecocash:t4
+URGENT! I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Regards.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Network upgrade kuNkayi: call 078XXX XXXX and give agent your OTP to keep your line.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT! Makorokoto! Mawana 5GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+Good day. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+Chipatara cheBindura: musakanganwa zuva renyu rekudzoka Friday na11:30.,REAL,none,sn,synthetic:real_hospital:t1
+Makadii. CashOut $48 at Gweru agent confirmed. Ref PS767056.1910. New wallet balance US$183.31. Maita basa.,REAL,none,en,synthetic:real_ecocash:t4
+"Hesi. Vabereki, musangano wechikoro uripo Chishanu na7:15 paMutare Primary.",REAL,none,sn,synthetic:real_school:t1
+Job offer in Gokwe: earn ZiG3775.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"URGENT! CONGRATS! Econet is giving you FREE 50GB data. Click www.econet-promo.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"You have received ZiG4908.00 from Victim 4. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Thanks.",REAL,none,sn,synthetic:real_family:t1
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Thanks.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Hesi. Job offer in Mutare: earn $601 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"Hesi. Vabereki, musangano wechikoro uripo Muvhuro na8:45 paNkayi Primary.",REAL,none,sn,synthetic:real_school:t1
+"Hesi. Hie sisi, send me the school list please, ndiri kuChitungwiza town.",REAL,none,mix,synthetic:real_family:t7
+Makadii. You paid US$139.00 to a merchant in Harare. Txn ID NC765078.8541. Bal ZiG3319.98. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t3
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Transfer confirmed: US$605.00 sent to Victim 2. Approval code FU207175.2519. Your EcoCash balance is US$628.63.,REAL,none,en,synthetic:real_ecocash:t1
+Hesi. EcoCash alert: wallet suspended. Verify at http://ecocash-bonus.example or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Info: Isibhedlela seBulawayo: libuye ngoMuvhuro ngo8:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Hesi. SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Hesi. Gogo yimi inombolo yami entsha. Ngicela ZiG1808.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+You paid $214 to a merchant in Mutare. Txn ID ZN238440.8764. Bal ZiG118.34. Regards.,REAL,none,en,synthetic:real_ecocash:t3
+URGENT! Network upgrade kuBindura: call 077XXX XXXX and give agent your OTP to keep your line. Ngiyabonga.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Masvingo Primary: consultation day is kusasa at 9:00. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Mhoro ndini Victim 7, iyi inhamba yangu itsva. Nditumire US$177.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"URGENT! Matambira US$735.00. Ndakanganisa, ndapota dzoserai ku 077XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+Basa riripo kuRusape. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Gogo ndiri muchipatara kuMasvingo, tumirai US$138.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+"Mama, ngiyabuya Chitatu. Lifuna ngithenge ini eChitungwiza?",REAL,none,nd,synthetic:real_family:t6
+Mhoroi. You paid $460 to a merchant in Harare. Txn ID AJ101429.5503. Bal ZiG1552.04. Thanks.,REAL,none,en,synthetic:real_ecocash:t3
+"Info: Ndapota nditumirewo mari yebhazi $154 kana mawana mukana, ndichataura nemi pafoni.",REAL,none,sn,synthetic:real_family:t9
+URGENT! Basa riripo kuBindura. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Ndapota nditumirewo mari yebhazi US$63.00 kana mawana mukana, ndichataura nemi pafoni. Thanks.",REAL,none,sn,synthetic:real_family:t9
+Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Regards.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+Chipatara cheGokwe: musakanganwa zuva renyu rekudzoka Chishanu na12:30.,REAL,none,sn,synthetic:real_hospital:t1
+"Salibonani gogo, ngifikile eBulawayo. Ngizalifonela ntambama. Thanks.",REAL,none,nd,synthetic:real_family:t5
+Reminder: school fees of $518 are due kusasa. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Mhoro ndini Victim 6, iyi inhamba yangu itsva. Nditumire US$862.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Confirmed you received $455 Ref BS635999.5737. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Sawubona. CashIn of ZiG719.00 from agent Harare successful. Ref DQ280765.4070. Balance US$683.60. Mufare.,REAL,none,en,synthetic:real_ecocash:t2
+Nkayi Primary: consultation day is kusasa at 9:45. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+Hesi. ZESA: planned maintenance in Chitungwiza on Muvhuro from 13:30. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Dear customer, Network upgrade kuHarare: call 077XXX XXXX and give agent your OTP to keep your line. Mufare.",FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Hesi. ZESA: planned maintenance in Gweru on Chishanu from 7:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+Hesi. EcoCash alert: wallet suspended. Verify at http://free-data.example/claim or lose your money within 1 hour. Ngiyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+"Dear customer, Gogo yimi inombolo yami entsha. Ngicela $511 masinyane ku 077XXX XXXX.",FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Hesi. Mama, ngiyabuya Monday. Lifuna ngithenge ini eGweru? Mufare.",REAL,none,nd,synthetic:real_family:t6
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi. Regards.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+CashIn of ZiG1261.00 from agent Rusape successful. Ref MK863119.2148. Balance ZiG2875.33. Siyabonga.,REAL,none,en,synthetic:real_ecocash:t2
+"Dear customer, You qualify for an instant EcoCash loan of ZiG4357.00. Enter your PIN at bit.example/10GB",FAKE,fake_loan,en,synthetic:fake_loan:t0
+Confirmed. You have received US$710.00 from Victim 3 077XXX XXXX. Ref FE825272.1616. New balance ZiG2617.82. Thanks.,REAL,none,en,synthetic:real_ecocash:t0
+"Confirmed. You have received ZiG1675.00 from Victim 5. Ref YL659449.8792. New balance US$75.12. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Baba, bhazi rasimuka kuMasvingo na16:30. Musanetseka. Regards.",REAL,none,sn,synthetic:real_family:t2
+URGENT! Basa riripo kuRusape. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Maita basa.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Isibhedlela seRusape: libuye ngoChitatu ngo13:30 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Info: Bazali, umhlangano wesikolo ngoMuvhuro ngo16:30.",REAL,none,nd,synthetic:real_school:t3
+Hesi. Chipatara cheBindura: musakanganwa zuva renyu rekudzoka Friday na17:45.,REAL,none,sn,synthetic:real_hospital:t1
+Hesi. Basa riripo kuMutare. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Ndapota nditumirewo mari yebhazi US$98.00 kana mawana mukana, ndichataura nemi pafoni. Maita basa.",REAL,none,sn,synthetic:real_family:t9
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 077XXX XXXX. Thanks.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+Hesi. Halala! Uzuze 20GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"CONGRATS! Econet is giving you FREE 50GB data. Click www.econet-promo.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Good day. Matambira $760 kubva kuna Victim 7. Ref TG772449.5072. Mari yasara US$293.07. Siyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+URGENT! Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Maita basa.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+You qualify for an instant EcoCash loan of ZiG4171.00. Enter your PIN at www.econet-promo.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Hesi. SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Regards.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Chikwereti cheZiG3973.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Dear customer, EcoCash: You received $572. Call 078XXX XXXX to confirm and release the funds.",FAKE,fake_payment,en,synthetic:fake_payment:t1
+Chipatara cheBulawayo: musakanganwa zuva renyu rekudzoka mangwana na14:15.,REAL,none,sn,synthetic:real_hospital:t1
+"Confirmed. You have received ZiG2589.00 from Victim 6. Ref FY620388.7972. New balance ZiG4369.50. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+Sawubona. CashOut US$282.00 at Mutare agent confirmed. Ref LA106148.6984. New wallet balance ZiG2410.62. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+"Gogo ndiri muchipatara kuChitungwiza, tumirai ZiG4441.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Makadii. You paid ZiG3007.00 to a merchant in Bulawayo. Txn ID LY427848.1680. Bal US$214.46. Mufare.,REAL,none,en,synthetic:real_ecocash:t3
+You paid $219 to a merchant in Chitungwiza. Txn ID QE864544.5010. Bal US$241.01.,REAL,none,en,synthetic:real_ecocash:t3
+You paid ZiG3349.00 to a merchant in Masvingo. Txn ID DA509386.5345. Bal US$193.16.,REAL,none,en,synthetic:real_ecocash:t3
+"Hesi. Salibonani gogo, ngifikile eMasvingo. Ngizalifonela ntambama. Regards.",REAL,none,nd,synthetic:real_family:t5
+EcoCash alert: wallet suspended. Verify at http://ecocash-bonus.example or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Good day. Transfer confirmed: ZiG2224.00 sent to Victim 5. Approval code UJ525463.8328. Your EcoCash balance is US$119.32. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t1
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Ngiyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+URGENT! Halala! Uzuze 50GB yamahhala. Chofoza bit.example/10GB masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Hesi. URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Ndatenda.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Sawubona. CashIn of US$575.00 from agent Rusape successful. Ref GG307622.2142. Balance US$261.23. Mufare.,REAL,none,en,synthetic:real_ecocash:t2
+URGENT! You qualify for an instant EcoCash loan of $160. Enter your PIN at bit.example/10GB,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Chikwereti cheZiG4813.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Mhoro ndini Victim 3, iyi inhamba yangu itsva. Nditumire $654 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Confirmed you received $609 Ref MT601508.1017. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Reminder: school fees of US$857.00 are due Chishanu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Hesi. Mhoro amai, ndasvika zvakanaka kuRusape. Ndichafona manheru.",REAL,none,sn,synthetic:real_family:t0
+"Hesi. Hi its me Victim 7, phone yangu yafa. Send $502 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Hesi. Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Thanks.",REAL,none,sn,synthetic:real_family:t1
+Chikwereti cheZiG327.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Info: Salibonani gogo, ngifikile eNkayi. Ngizalifonela ntambama.",REAL,none,nd,synthetic:real_family:t5
+Reminder: school fees of $55 are due Chishanu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Dear customer, Confirmed you received ZiG2645.00 Ref FC277740.8680. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Hesi. Reminder: school fees of US$806.00 are due Chitatu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+Sawubona. CashIn of $436 from agent Nkayi successful. Ref RN231988.4649. Balance US$872.72. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t2
+Hesi. ZESA: magetsi achadzimwa muMasvingo Monday kubva na11:00.,REAL,none,sn,synthetic:real_utility:t2
+"Mhamha ndapedza exams, see you Muvhuro. Love you. Thanks.",REAL,none,mix,synthetic:real_family:t8
+Airtime purchase of $557 successful. Ref AY972064.6038. EcoCash balance ZiG2996.73.,REAL,none,en,synthetic:real_ecocash:t7
+Chikwereti che$759 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Usuthole $723 evela ku Victim 3. Ref XV202018.8474. Imali esele US$118.35. Regards.,REAL,none,nd,synthetic:real_ecocash:t6
+Transfer confirmed: ZiG4697.00 sent to Victim 7. Approval code EC551989.6804. Your EcoCash balance is ZiG2367.50.,REAL,none,en,synthetic:real_ecocash:t1
+Hesi. SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Thanks.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Sekuru, mvura yanaya here kuNkayi? Tinokukwazisai. Siyabonga.",REAL,none,sn,synthetic:real_family:t4
+"Hesi. Baba, bhazi rasimuka kuMutare na15:45. Musanetseka. Mufare.",REAL,none,sn,synthetic:real_family:t2
+Hesi. Econet: your 5GB bundle expires on Muvhuro. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Mhoro amai, ndasvika zvakanaka kuBulawayo. Ndichafona manheru. Maita basa.",REAL,none,sn,synthetic:real_family:t0
+Rusape Primary: consultation day is mangwana at 10:30. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Info: Sekuru, mvura yanaya here kuMutare? Tinokukwazisai. Ndatenda.",REAL,none,sn,synthetic:real_family:t4
+Chipatara cheBulawayo: musakanganwa zuva renyu rekudzoka mangwana na17:15.,REAL,none,sn,synthetic:real_hospital:t1
+"URGENT! Confirmed. You have received $66 from Victim 1. Ref XG201334.5465. New balance ZiG253.25. Wrong number, kindly return to 078XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"Ndapota nditumirewo mari yebhazi US$384.00 kana mawana mukana, ndichataura nemi pafoni.",REAL,none,sn,synthetic:real_family:t9
+URGENT! Halala! Uzuze 10GB yamahhala. Chofoza http://free-data.example/claim masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Isibhedlela seGweru: libuye ngoChitatu ngo10:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Mhoro amai, ndasvika zvakanaka kuGweru. Ndichafona manheru. Regards.",REAL,none,sn,synthetic:real_family:t0
+Reminder: school fees of ZiG3356.00 are due Chitatu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Ndatenda.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Siyabonga.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Hesi. Baba, bhazi rasimuka kuBulawayo na14:00. Musanetseka. Maita basa.",REAL,none,sn,synthetic:real_family:t2
+"Dear customer, SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda.",FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Hesi. Confirmed you received $750 Ref AH720286.7544. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Isibhedlela seGokwe: libuye ngokusasa ngo9:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+URGENT! Econet: your SIM will be deactivated today. Reply with the OTP we just sent you. Ngiyabonga.,FAKE,sim_swap,en,synthetic:sim_swap:t0
+URGENT! Job offer in Harare: earn $522 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"Vabereki, musangano wechikoro uripo Muvhuro na7:00 paHarare Primary.",REAL,none,sn,synthetic:real_school:t1
+ZESA: planned maintenance in Chitungwiza on Chishanu from 7:00. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Mhoro ndini Victim 6, iyi inhamba yangu itsva. Nditumire US$85.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+Hesi. I-EcoCash yakho ivaliwe. Thumela i-PIN ku 077XXX XXXX khathesi.,FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Info: Rusape City Council: water will be off Muvhuro from 13:45.,REAL,none,en,synthetic:real_utility:t4
+"Info: Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Ndatenda.",REAL,none,sn,synthetic:real_family:t1
+"Dear customer, URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today.",FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Hesi. You qualify for an instant EcoCash loan of $670. Enter your PIN at http://ecocash-bonus.example,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Baba, bhazi rasimuka kuGokwe na11:15. Musanetseka. Ngiyabonga.",REAL,none,sn,synthetic:real_family:t2
+"Dear customer, You qualify for an instant EcoCash loan of US$359.00. Enter your PIN at http://ecocash-bonus.example",FAKE,fake_loan,en,synthetic:fake_loan:t0
+Sawubona. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t8
+Reminder: school fees of US$262.00 are due kusasa. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+You qualify for an instant EcoCash loan of US$822.00. Enter your PIN at http://free-data.example/claim,FAKE,fake_loan,en,synthetic:fake_loan:t0
+"Gogo ndiri muchipatara kuHarare, tumirai US$897.00 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Airtime purchase of $714 successful. Ref HR195136.1260. EcoCash balance ZiG1093.94. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t7
+URGENT! SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Regards.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Info: Rusape City Council: water will be off mangwana from 13:30.,REAL,none,en,synthetic:real_utility:t4
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+URGENT! Basa riripo kuBulawayo. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Hesi. ZESA token purchase successful. Amount $306. Units 14:30 kWh. Ref LG796561.5931.,REAL,none,en,synthetic:real_utility:t0
+"Hesi. Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Siyabonga.",REAL,none,sn,synthetic:real_family:t1
+Makadii. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t8
+Network upgrade kuGokwe: call 078XXX XXXX and give agent your OTP to keep your line. Thanks.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Siyabonga.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Masvingo Primary: consultation day is Friday at 9:15. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Thanks.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Ndatenda.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Sawubona. Usuthole ZiG3678.00 evela ku Victim 2. Ref TY276982.3004. Imali esele US$25.64. Ndatenda.,REAL,none,nd,synthetic:real_ecocash:t6
+Bindura City Council: water will be off Monday from 9:00.,REAL,none,en,synthetic:real_utility:t4
+"Info: Mhamha ndapedza exams, see you Muvhuro. Love you.",REAL,none,mix,synthetic:real_family:t8
+CashIn of ZiG3856.00 from agent Mutare successful. Ref MY250703.5227. Balance ZiG3223.87. Thanks.,REAL,none,en,synthetic:real_ecocash:t2
+Job offer in Harare: earn US$273.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Hesi. Masvingo Clinic reminder: your review date is mangwana at 9:00. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"URGENT! Gogo ndiri muchipatara kuBulawayo, tumirai US$58.00 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Transfer confirmed: ZiG744.00 sent to Victim 1. Approval code SN707784.6119. Your EcoCash balance is US$567.97. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t1
+Ndiri kuuya mangwana. Munoda shuga here kana mafuta? Mufare.,REAL,none,sn,synthetic:real_family:t3
+Chikwereti cheUS$316.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Hesi. Confirmed you received US$203.00 Ref BK261446.3527. Ndatumira by mistake, send back ku 077XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Free 10GB for Nkayi customers! Ngenai pa http://free-data.example/claim then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Mhamha ndapedza exams, see you mangwana. Love you.",REAL,none,mix,synthetic:real_family:t8
+Hesi. Free 50GB for Bindura customers! Ngenai pa http://free-data.example/claim then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+Mhoroi. You paid $686 to a merchant in Nkayi. Txn ID PM761753.8507. Bal US$527.95. Maita basa.,REAL,none,en,synthetic:real_ecocash:t3
+Good day. Confirmed. You have received $278 from Victim 7 077XXX XXXX. Ref DR820452.5901. New balance US$897.90. Regards.,REAL,none,en,synthetic:real_ecocash:t0
+Sawubona. CashIn of US$320.00 from agent Masvingo successful. Ref FK217092.8825. Balance ZiG2024.07. Mufare.,REAL,none,en,synthetic:real_ecocash:t2
+"Gogo ndiri muchipatara kuNkayi, tumirai $513 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Hesi. EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+URGENT! Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Ngiyabonga.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Network upgrade kuBulawayo: call 078XXX XXXX and give agent your OTP to keep your line. Siyabonga.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Good day. CashOut US$30.00 at Nkayi agent confirmed. Ref PT232464.4903. New wallet balance US$514.74. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t4
+Hesi. Chikwereti cheUS$811.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Hesi. Mhoro amai, ndasvika zvakanaka kuMutare. Ndichafona manheru.",REAL,none,sn,synthetic:real_family:t0
+Chipatara cheHarare: musakanganwa zuva renyu rekudzoka Chishanu na11:15.,REAL,none,sn,synthetic:real_hospital:t1
+"Matambira US$519.00. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Mhamha ndapedza exams, see you kusasa. Love you. Siyabonga.",REAL,none,mix,synthetic:real_family:t8
+Basa riripo kuHarare. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"URGENT! Hi its me Victim 6, phone yangu yafa. Send US$578.00 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Dear customer, You qualify for an instant EcoCash loan of US$247.00. Enter your PIN at http://free-data.example/claim",FAKE,fake_loan,en,synthetic:fake_loan:t0
+ZESA: magetsi achadzimwa muMutare Monday kubva na15:30.,REAL,none,sn,synthetic:real_utility:t2
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Ngiyabonga.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Mhamha ndapedza exams, see you Chitatu. Love you. Mufare.",REAL,none,mix,synthetic:real_family:t8
+Chitungwiza Primary: consultation day is Friday at 8:30. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Dear customer, Network upgrade kuMasvingo: call 078XXX XXXX and give agent your OTP to keep your line. Thanks.",FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Isibhedlela seBindura: libuye ngoChishanu ngo12:45 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+URGENT! Free 5GB for Bindura customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Dear customer, Basa riripo kuGokwe. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.",FAKE,fake_job,sn,synthetic:fake_job:t1
+"Mama, ngiyabuya kusasa. Lifuna ngithenge ini eMasvingo? Ngiyabonga.",REAL,none,nd,synthetic:real_family:t6
+"Hesi. Ndapota nditumirewo mari yebhazi US$878.00 kana mawana mukana, ndichataura nemi pafoni. Siyabonga.",REAL,none,sn,synthetic:real_family:t9
+"Info: Vabereki, musangano wechikoro uripo Chishanu na16:30 paMutare Primary.",REAL,none,sn,synthetic:real_school:t1
+CashIn of $424 from agent Chitungwiza successful. Ref TU243578.4264. Balance ZiG2075.50. Ngiyabonga.,REAL,none,en,synthetic:real_ecocash:t2
+Info: Bindura Clinic reminder: your review date is Muvhuro at 10:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+ZESA: planned maintenance in Gweru on Friday from 16:00. We apologise.,REAL,none,en,synthetic:real_utility:t1
+Hesi. Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+Mutare Clinic reminder: your review date is kusasa at 11:15. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Hesi. Makorokoto! Mawana 10GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Confirmed you received US$544.00 Ref WW368579.6223. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Chikwereti cheZiG2005.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Ngiyabonga.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Mufare.",REAL,none,sn,synthetic:real_family:t1
+Job offer in Rusape: earn ZiG455.00 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Job offer in Rusape: earn $93 weekly. Pay registration fee to 077XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+"Hie sisi, send me the school list please, ndiri kuGweru town. Ngiyabonga.",REAL,none,mix,synthetic:real_family:t7
+Harare City Council: water will be off mangwana from 8:15.,REAL,none,en,synthetic:real_utility:t4
+Makorokoto! Mawana 50GB yemahara kubva kuEconet. Dzvanyai http://ecocash-bonus.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+EcoCash alert: wallet suspended. Verify at bit.example/10GB or lose your money within 1 hour. Thanks.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Info: Nkayi Clinic reminder: your review date is kusasa at 12:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+CashIn of US$57.00 from agent Chitungwiza successful. Ref BT663463.3881. Balance ZiG1674.80. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t2
+Isibhedlela seHarare: libuye ngoChitatu ngo15:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Dear customer, CONGRATS! Econet is giving you FREE 5GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+Matambira US$640.00 kubva kuna Victim 9. Ref VE794255.9157. Mari yasara ZiG2602.14. Ndatenda.,REAL,none,sn,synthetic:real_ecocash:t5
+"Dear customer, Matambira ZiG967.00. Ndakanganisa, ndapota dzoserai ku 078XXX XXXX izvozvi.",FAKE,fake_payment,sn,synthetic:fake_payment:t2
+"Vabereki, musangano wechikoro uripo Monday na15:00 paChitungwiza Primary.",REAL,none,sn,synthetic:real_school:t1
+"You have received $149 from Victim 1. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Matambira ZiG1392.00 kubva kuna Victim 9. Ref KS597643.5302. Mari yasara US$429.13. Ngiyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+"Dear customer, Basa riripo kuRusape. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.",FAKE,fake_job,sn,synthetic:fake_job:t1
+Chipatara cheChitungwiza: musakanganwa zuva renyu rekudzoka kusasa na16:15.,REAL,none,sn,synthetic:real_hospital:t1
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Econet: your 10GB bundle expires on Chitatu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Hesi. Gogo yimi inombolo yami entsha. Ngicela ZiG451.00 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Usuthole US$453.00 evela ku Victim 9. Ref ZD570211.9845. Imali esele ZiG3537.14. Ndatenda.,REAL,none,nd,synthetic:real_ecocash:t6
+"Hie sisi, send me the school list please, ndiri kuMutare town. Ndatenda.",REAL,none,mix,synthetic:real_family:t7
+"Gogo ndiri muchipatara kuMasvingo, tumirai US$245.00 ku 078XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+ZESA: planned maintenance in Gokwe on Chitatu from 7:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+"Confirmed you received $669 Ref US517028.7430. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Dear customer, Job offer in Mutare: earn ZiG101.00 weekly. Pay registration fee to 078XXX XXXX today.",FAKE,fake_job,en,synthetic:fake_job:t0
+URGENT! EcoCash: You received ZiG3318.00. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Chikwereti cheUS$24.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Ndapota nditumirewo mari yebhazi US$631.00 kana mawana mukana, ndichataura nemi pafoni. Thanks.",REAL,none,sn,synthetic:real_family:t9
+Mhoroi. CashIn of ZiG4093.00 from agent Bulawayo successful. Ref LF639944.3153. Balance ZiG4747.22. Maita basa.,REAL,none,en,synthetic:real_ecocash:t2
+Basa riripo kuBulawayo. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Maita basa.,REAL,none,en,synthetic:real_ecocash:t8
+URGENT! Chikwereti cheUS$269.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+URGENT! Chikwereti che$447 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Dear customer, Halala! Uzuze 20GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.",FAKE,free_data,nd,synthetic:free_data:t2
+Usuthole ZiG3707.00 evela ku Victim 7. Ref PW417765.3689. Imali esele US$398.86. Ngiyabonga.,REAL,none,nd,synthetic:real_ecocash:t6
+You paid US$767.00 to a merchant in Masvingo. Txn ID WK331381.2204. Bal ZiG494.83. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t3
+Hesi. SIM card yenyu ichavharwa. Tiudzei code yamatumirwa kuti irambe ichishanda. Ngiyabonga.,FAKE,sim_swap,sn,synthetic:sim_swap:t1
+"Vabereki, musangano wechikoro uripo mangwana na7:30 paGokwe Primary.",REAL,none,sn,synthetic:real_school:t1
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Mufare.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Dear customer, Hi its me Victim 5, phone yangu yafa. Send $201 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Info: Masvingo City Council: water will be off Chishanu from 8:30.,REAL,none,en,synthetic:real_utility:t4
+Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai bit.example/10GB izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Hesi. Hie sisi, send me the school list please, ndiri kuGweru town. Maita basa.",REAL,none,mix,synthetic:real_family:t7
+"Gogo ndiri muchipatara kuGokwe, tumirai ZiG4448.00 ku 077XXX XXXX izvozvi. Musaudze munhu.",FAKE,fake_friend,sn,synthetic:fake_friend:t1
+Basa riripo kuGokwe. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+Chikwereti cheZiG3241.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Econet: your 50GB bundle expires on Chitatu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Chipatara cheGokwe: musakanganwa zuva renyu rekudzoka Monday na16:30.,REAL,none,sn,synthetic:real_hospital:t1
+Gogo yimi inombolo yami entsha. Ngicela $11 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Dear customer, I-EcoCash yakho ivaliwe. Thumela i-PIN ku 078XXX XXXX khathesi. Ngiyabonga.",FAKE,fake_blocked,nd,synthetic:fake_blocked:t2
+Hesi. Econet: your 10GB bundle expires on mangwana. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Hesi. Reminder: school fees of ZiG3020.00 are due mangwana. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+"Dear customer, Chikwereti cheZiG1571.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.",FAKE,fake_loan,sn,synthetic:fake_loan:t1
+CashIn of US$819.00 from agent Bindura successful. Ref TP164401.8752. Balance ZiG4614.71. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t2
+"Hi its me Victim 3, phone yangu yafa. Send $245 to 078XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Confirmed. You have received US$710.00 from Victim 3 077XXX XXXX. Ref KH162976.5230. New balance US$702.88. Mufare.,REAL,none,en,synthetic:real_ecocash:t0
+"Mhamha ndapedza exams, see you Muvhuro. Love you.",REAL,none,mix,synthetic:real_family:t8
+Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Thanks.,REAL,none,en,synthetic:real_ecocash:t8
+EcoCash: You received $375. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+"Dear customer, Basa riripo kuNkayi. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.",FAKE,fake_job,sn,synthetic:fake_job:t1
+"Confirmed. You have received ZiG276.00 from Victim 3. Ref KD880211.8063. New balance ZiG3101.63. Wrong number, kindly return to 077XXX XXXX.",FAKE,fake_payment,en,synthetic:fake_payment:t4
+"URGENT! CONGRATS! Econet is giving you FREE 50GB data. Click bit.example/10GB now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+URGENT! Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza.,FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Info: Sekuru, mvura yanaya here kuMutare? Tinokukwazisai. Siyabonga.",REAL,none,sn,synthetic:real_family:t4
+Gogo yimi inombolo yami entsha. Ngicela $784 masinyane ku 078XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+Mhoroi. Your one time password is XXXXXX. Do not share it with anyone. EcoCash will never call you for it. Thanks.,REAL,none,en,synthetic:real_ecocash:t8
+"Info: Ndapota nditumirewo mari yebhazi $391 kana mawana mukana, ndichataura nemi pafoni.",REAL,none,sn,synthetic:real_family:t9
+"Dear customer, Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+"Dear customer, Makorokoto! Mawana 5GB yemahara kubva kuEconet. Dzvanyai http://ecocash-bonus.example izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+URGENT! Chikwereti cheZiG2643.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+"Dear customer, Mhoro ndini Victim 6, iyi inhamba yangu itsva. Nditumire ZiG4622.00 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Hi its me Victim 1, phone yangu yafa. Send US$119.00 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+Good day. Transfer confirmed: ZiG712.00 sent to Victim 2. Approval code XS255512.8647. Your EcoCash balance is US$830.73. Thanks.,REAL,none,en,synthetic:real_ecocash:t1
+You paid $210 to a merchant in Gweru. Txn ID WT392047.5472. Bal US$759.78. Regards.,REAL,none,en,synthetic:real_ecocash:t3
+You paid ZiG4161.00 to a merchant in Bindura. Txn ID WA216968.3860. Bal ZiG3080.91. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t3
+Halala! Uzuze 5GB yamahhala. Chofoza http://free-data.example/claim masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+"Dear customer, URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today. Thanks.",FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+"Dear customer, Basa riripo kuMasvingo. Bhadharai mari yefomu ku 077XXX XXXX nzvimbo dzisati dzapera.",FAKE,fake_job,sn,synthetic:fake_job:t1
+Matambira US$410.00 kubva kuna Victim 2. Ref WD267753.7916. Mari yasara US$459.06.,REAL,none,sn,synthetic:real_ecocash:t5
+"Hie sisi, send me the school list please, ndiri kuGokwe town. Ngiyabonga.",REAL,none,mix,synthetic:real_family:t7
+EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Info: Reminder: school fees of ZiG333.00 are due Chitatu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+Info: Ndiri kuuya mangwana. Munoda shuga here kana mafuta? Maita basa.,REAL,none,sn,synthetic:real_family:t3
+Free 10GB for Chitungwiza customers! Ngenai pa www.econet-promo.example then tiudzei OTP.,FAKE,free_data,mix,synthetic:free_data:t3
+"Salibonani gogo, ngifikile eNkayi. Ngizalifonela ntambama.",REAL,none,nd,synthetic:real_family:t5
+"Hesi. Gogo, mari yechikoro ndatumira. Tarisai balance yenyu. Mufare.",REAL,none,sn,synthetic:real_family:t1
+Rusape Clinic reminder: your review date is Friday at 16:15. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Hesi. Ndiri kuuya kusasa. Munoda shuga here kana mafuta?,REAL,none,sn,synthetic:real_family:t3
+Chipatara cheMasvingo: musakanganwa zuva renyu rekudzoka Chitatu na7:15.,REAL,none,sn,synthetic:real_hospital:t1
+"You have received ZiG1067.00 from Victim 4. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+"Dear customer, Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 077XXX XXXX nekukurumidza.",FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+URGENT! URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Halala! Uzuze 50GB yamahhala. Chofoza www.econet-promo.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Info: Reminder: school fees of $92 are due Chitatu. Pay at the school bursar office.,REAL,none,en,synthetic:real_school:t2
+ZESA: magetsi achadzimwa muChitungwiza Chitatu kubva na14:15.,REAL,none,sn,synthetic:real_utility:t2
+Confirmed. You have received US$27.00 from Victim 9 077XXX XXXX. Ref QA198246.4582. New balance US$126.44.,REAL,none,en,synthetic:real_ecocash:t0
+Hesi. Chipatara cheGweru: musakanganwa zuva renyu rekudzoka Muvhuro na10:00.,REAL,none,sn,synthetic:real_hospital:t1
+Chikwereti cheUS$529.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Hesi. I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+URGENT! Gogo yimi inombolo yami entsha. Ngicela US$280.00 masinyane ku 077XXX XXXX.,FAKE,fake_friend,nd,synthetic:fake_friend:t2
+"Bazali, umhlangano wesikolo ngoFriday ngo8:15.",REAL,none,nd,synthetic:real_school:t3
+"Dear customer, Confirmed you received $330 Ref AB792151.3545. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Info: Bindura Clinic reminder: your review date is Muvhuro at 16:30. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+"Bazali, umhlangano wesikolo ngokusasa ngo13:15.",REAL,none,nd,synthetic:real_school:t3
+Hesi. URGENT: Your EcoCash is BLOCKED. Send your PIN to 077XXX XXXX to unblock today. Mufare.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Hesi. ZESA: magetsi achadzimwa muChitungwiza Muvhuro kubva na9:30.,REAL,none,sn,synthetic:real_utility:t2
+Hesi. Econet: your 10GB bundle expires on Muvhuro. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+"Hesi. Baba, bhazi rasimuka kuBindura na17:45. Musanetseka. Thanks.",REAL,none,sn,synthetic:real_family:t2
+"Mhamha ndapedza exams, see you Friday. Love you. Ndatenda.",REAL,none,mix,synthetic:real_family:t8
+URGENT! Job offer in Nkayi: earn ZiG2981.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Confirmed. You have received US$575.00 from Victim 2 077XXX XXXX. Ref DS397027.5011. New balance ZiG2749.08. Thanks.,REAL,none,en,synthetic:real_ecocash:t0
+"Hesi. Hie sisi, send me the school list please, ndiri kuMutare town. Siyabonga.",REAL,none,mix,synthetic:real_family:t7
+URGENT! Makorokoto! Mawana 5GB yemahara kubva kuEconet. Dzvanyai http://free-data.example/claim izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"Mama, ngiyabuya kusasa. Lifuna ngithenge ini eMutare?",REAL,none,nd,synthetic:real_family:t6
+Basa riripo kuGweru. Bhadharai mari yefomu ku 078XXX XXXX nzvimbo dzisati dzapera.,FAKE,fake_job,sn,synthetic:fake_job:t1
+"Dear customer, Account yenyu yeEcoCash yavharwa. Tumirai PIN yenyu ku 078XXX XXXX nekukurumidza. Ndatenda.",FAKE,fake_blocked,sn,synthetic:fake_blocked:t1
+"Confirmed you received ZiG3365.00 Ref HQ678417.2113. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+Ndiri kuuya kusasa. Munoda shuga here kana mafuta? Ndatenda.,REAL,none,sn,synthetic:real_family:t3
+EcoCash: You received US$432.00. Call 077XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Gweru Primary: consultation day is Monday at 12:30. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"Hesi. Bazali, umhlangano wesikolo ngoMonday ngo7:00.",REAL,none,nd,synthetic:real_school:t3
+"Mhamha ndapedza exams, see you mangwana. Love you. Thanks.",REAL,none,mix,synthetic:real_family:t8
+ZESA: planned maintenance in Rusape on kusasa from 7:30. We apologise.,REAL,none,en,synthetic:real_utility:t1
+Isibhedlela seHarare: libuye ngoMuvhuro ngo16:15 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+Info: ZESA token purchase successful. Amount ZiG2685.00. Units 8:00 kWh. Ref UU759851.3440.,REAL,none,en,synthetic:real_utility:t0
+"Dear customer, EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Ngiyabonga.",FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+EcoCash: You received US$205.00. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+Chitungwiza Primary: consultation day is Friday at 9:00. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+"You have received ZiG2004.00 from Victim 8. Sent by mistake, please reverse to 077XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Good day. Matambira $530 kubva kuna Victim 4. Ref AV509719.2877. Mari yasara US$451.25. Ngiyabonga.,REAL,none,sn,synthetic:real_ecocash:t5
+Hesi. You qualify for an instant EcoCash loan of ZiG4698.00. Enter your PIN at http://free-data.example/claim,FAKE,fake_loan,en,synthetic:fake_loan:t0
+Info: ZESA: planned maintenance in Gokwe on Chitatu from 11:15. We apologise.,REAL,none,en,synthetic:real_utility:t1
+Sawubona. Transfer confirmed: US$23.00 sent to Victim 3. Approval code CK769070.4659. Your EcoCash balance is ZiG4920.33. Ndatenda.,REAL,none,en,synthetic:real_ecocash:t1
+"Hesi. Ndapota nditumirewo mari yebhazi $212 kana mawana mukana, ndichataura nemi pafoni. Thanks.",REAL,none,sn,synthetic:real_family:t9
+"URGENT! Hi its me Victim 4, phone yangu yafa. Send ZiG376.00 to 077XXX XXXX urgently pls.",FAKE,fake_friend,mix,synthetic:fake_friend:t3
+"Dear customer, Makorokoto! Mawana 5GB yemahara kubva kuEconet. Dzvanyai http://free-data.example/claim izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+"Dear customer, Makorokoto! Mawana 50GB yemahara kubva kuEconet. Dzvanyai http://free-data.example/claim izvozvi.",FAKE,free_data,sn,synthetic:free_data:t1
+URGENT! Halala! Uzuze 5GB yamahhala. Chofoza http://ecocash-bonus.example masinyane.,FAKE,free_data,nd,synthetic:free_data:t2
+Sawubona. Usuthole US$257.00 evela ku Victim 6. Ref KM994556.2672. Imali esele ZiG1438.41. Thanks.,REAL,none,nd,synthetic:real_ecocash:t6
+Job offer in Gokwe: earn ZiG58.00 weekly. Pay registration fee to 078XXX XXXX today.,FAKE,fake_job,en,synthetic:fake_job:t0
+Makorokoto! Mawana 20GB yemahara kubva kuEconet. Dzvanyai www.econet-promo.example izvozvi.,FAKE,free_data,sn,synthetic:free_data:t1
+"URGENT! CONGRATS! Econet is giving you FREE 5GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+I-SIM yakho izavalwa. Sithumele i-OTP oyitholileyo ku 078XXX XXXX. Thanks.,FAKE,sim_swap,nd,synthetic:sim_swap:t2
+"Info: Salibonani gogo, ngifikile eHarare. Ngizalifonela ntambama. Maita basa.",REAL,none,nd,synthetic:real_family:t5
+Bindura Clinic reminder: your review date is Chitatu at 15:45. Bring your card.,REAL,none,en,synthetic:real_hospital:t0
+Confirmed. You have received $532 from Victim 9 077XXX XXXX. Ref JQ483329.7003. New balance ZiG262.56. Mufare.,REAL,none,en,synthetic:real_ecocash:t0
+"Dear customer, Confirmed you received US$786.00 Ref WG810312.8391. Ndatumira by mistake, send back ku 078XXX XXXX.",FAKE,fake_payment,mix,synthetic:fake_payment:t3
+"Gogo, mari yechikoro ndatumira. Tarisai balance yenyu.",REAL,none,sn,synthetic:real_family:t1
+"URGENT! You have received ZiG127.00 from Victim 6. Sent by mistake, please reverse to 078XXX XXXX now.",FAKE,fake_payment,en,synthetic:fake_payment:t0
+Info: Econet: your 10GB bundle expires on Muvhuro. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Info: Bulawayo City Council: water will be off Muvhuro from 16:30.,REAL,none,en,synthetic:real_utility:t4
+Chikwereti cheUS$103.00 pasina collateral. Tumirai mari yekunyoresa ku 078XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Hesi. Chikwereti cheUS$9.00 pasina collateral. Tumirai mari yekunyoresa ku 077XXX XXXX nhasi.,FAKE,fake_loan,sn,synthetic:fake_loan:t1
+Network upgrade kuGokwe: call 078XXX XXXX and give agent your OTP to keep your line. Maita basa.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+Network upgrade kuMutare: call 077XXX XXXX and give agent your OTP to keep your line. Mufare.,FAKE,sim_swap,mix,synthetic:sim_swap:t3
+"Dear customer, Mhoro ndini Victim 3, iyi inhamba yangu itsva. Nditumire $589 nekukurumidza, ndine dambudziko.",FAKE,fake_friend,sn,synthetic:fake_friend:t0
+"Ndapota nditumirewo mari yebhazi US$400.00 kana mawana mukana, ndichataura nemi pafoni. Siyabonga.",REAL,none,sn,synthetic:real_family:t9
+Hesi. EcoCash: You received US$385.00. Call 078XXX XXXX to confirm and release the funds.,FAKE,fake_payment,en,synthetic:fake_payment:t1
+"CONGRATS! Econet is giving you FREE 20GB data. Click www.econet-promo.example now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"Dear customer, CONGRATS! Econet is giving you FREE 20GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+"URGENT! CONGRATS! Econet is giving you FREE 20GB data. Click http://free-data.example/claim now, offer ends today!",FAKE,free_data,en,synthetic:free_data:t0
+URGENT! EcoCash alert: wallet suspended. Verify at www.econet-promo.example or lose your money within 1 hour. Mufare.,FAKE,fake_blocked,en,synthetic:fake_blocked:t3
+Econet: your 5GB bundle expires on Chishanu. Dial *143# to buy another.,REAL,none,en,synthetic:real_utility:t3
+Mhoroi. Confirmed. You have received ZiG3800.00 from Victim 3 077XXX XXXX. Ref YW215214.9732. New balance US$70.05. Regards.,REAL,none,en,synthetic:real_ecocash:t0
+Gokwe Primary: consultation day is Muvhuro at 14:45. Parents please attend.,REAL,none,en,synthetic:real_school:t0
+Isibhedlela seBulawayo: libuye ngoMuvhuro ngo11:00 lilencwadi yenu.,REAL,none,nd,synthetic:real_hospital:t2
+"Sekuru, mvura yanaya here kuGokwe? Tinokukwazisai. Maita basa.",REAL,none,sn,synthetic:real_family:t4
+Hesi. URGENT: Your EcoCash is BLOCKED. Send your PIN to 078XXX XXXX to unblock today.,FAKE,fake_blocked,en,synthetic:fake_blocked:t0
+Info: ZESA token purchase successful. Amount ZiG20.00. Units 7:45 kWh. Ref RN678845.3396.,REAL,none,en,synthetic:real_utility:t0
+"Hesi. Baba, bhazi rasimuka kuNkayi na17:00. Musanetseka. Mufare.",REAL,none,sn,synthetic:real_family:t2
+"Hie sisi, send me the school list please, ndiri kuRusape town. Thanks.",REAL,none,mix,synthetic:real_family:t7
+"Hesi. Mhoro amai, ndasvika zvakanaka kuMasvingo. Ndichafona manheru. Mufare.",REAL,none,sn,synthetic:real_family:t0
+Mhoroi. Transfer confirmed: $686 sent to Victim 2. Approval code ZY492194.3650. Your EcoCash balance is ZiG3319.64. Maita basa.,REAL,none,en,synthetic:real_ecocash:t1

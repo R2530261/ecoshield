@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EcoShield admin</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<header><h1>Review reports</h1></header><main>
+{% if not logged_in %}
+<form method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><label>Password <input type="password" name="password" required></label><button>Log in</button></form><p>{{ error or "" }}</p>
+{% else %}
+<p><a href="{{ url_for('export') }}">Download approved reports (CSV)</a></p>
+<p>Remove or reject anything containing names or personal details.</p>
+{% for id, sms, at in rows %}<div class="card"><p>{{ sms }}</p><small>{{ at }} UTC</small>
+<form method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ id }}">
+<button name="status" value="approved">Approve</button><button name="status" value="rejected" class="alt">Reject</button></form></div>
+{% else %}<p>No pending reports.</p>{% endfor %}{% endif %}
+</main></body></html>

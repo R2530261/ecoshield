@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf" content="{{ csrf }}"><title>EcoShield</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<header><h1>EcoShield</h1><div>Check the SMS before you send money.</div></header><nav><a href="/">Automatic inbox</a><a href="/check" aria-current="page">Copy and paste</a></nav><main>
+<h2>Paste SMS here</h2>
+<label for="sender">Who sent it?</label>
+<select id="sender"><option value="unknown">Not sure</option><option value="ecocash">"EcoCash"</option><option value="saved">Saved contact</option><option value="new">New number</option></select>
+<textarea id="sms" maxlength="1000" aria-label="SMS text"></textarea>
+<button id="check">CHECK</button><button id="clear" class="alt">CLEAR</button>
+<p id="error" role="alert"></p>
+<div id="out" role="status" hidden><b id="title"></b><p id="advice"></p><ul id="reasons"></ul><small id="model"></small></div>
+{% if ai %}<div id="aibox" hidden>
+<label class="consent"><input type="checkbox" id="aiconsent"> Send this message to an AI service for an explanation. Numbers and links are masked; names are not.</label>
+<button id="explain" class="alt">Explain</button><p id="aitext" role="status"></p></div>{% endif %}
+<div id="reportbox" hidden>
+<label class="consent"><input type="checkbox" id="consent"> I agree to submit this message and have removed names.</label>
+<button id="report" class="warn">REPORT SCAM</button><p id="thanks" role="status"></p></div>
+<h2>Stats</h2><div class="grid">
+<div class="stat"><strong id="total">{{ stats.total }}</strong>Total checks</div>
+<div class="stat"><strong id="danger_pct">{{ stats.danger_pct }}%</strong>Flagged danger</div>
+<div class="stat"><strong id="reports">{{ stats.reports }}</strong>Reviewed reports</div>
+<div class="stat"><strong>US$30M+</strong>Estimated yearly mobile money fraud<small>ICT Minister, April 2026</small></div></div>
+<h2>7 Problems</h2><div class="grid">
+{% for title, body in [
+ ("Free data link + OTP call", "Chitungwiza: 11 suspects accused of taking more than US$61,000."),
+ ("'EcoCash BLOCKED, send PIN'", "Never send your PIN."),
+ ("Hijacked WhatsApp", "'I am Tendai, send me money.' Call Tendai on the old number."),
+ ("Fake payment message", "Check your own balance. Manipulated messages featured in a fraud case that began in Rusape."),
+ ("Cash-in and trust fraud", "Nkayi: two student nurses and a cashier convicted in separate cases totalling nearly US$5,000."),
+ ("SIM swap", "Network suddenly gone? Ask Econet immediately."),
+ ("Gogo targeted", "Trust and hurry. Stop and call family.")] %}
+<div class="card"><b>{{ loop.index }}. {{ title }}</b><br>{{ body }}</div>{% endfor %}</div>
+<h2>Comparison</h2><div class="scroll"><table><tr><th>Service</th><th>What it does</th></tr>
+<tr><td>Truecaller</td><td>Caller ID and spam blocking</td></tr><tr><td>UK 7726</td><td>Forward suspicious texts to your operator</td></tr>
+<tr><td>M-Pesa (Kenya)</td><td>Provider-side fraud controls and warnings</td></tr><tr><td><b>EcoShield (prototype)</b></td><td>Automatic warning on EcoCash scams (simulated)</td></tr></table></div>
+<h2>Global version (planned)</h2><p>Kenya: M-Pesa + Swahili. Nigeria: OPay + Pidgin. USA: Cash App + Spanish. India: Paytm + Hindi. Each needs its own data and rules.</p>
+<h2>Model results</h2><p>Synthetic data only. Not real-world accuracy. Scores are for the model alone, without the safety rules.</p><div class="grid">
+{% for name, m in metrics.items() %}<div class="scroll"><b>{{ name }}</b><br>Accuracy {{ "%.1f"|format(m.accuracy*100) }}%<br>Precision {{ "%.1f"|format(m.precision*100) }}%<br>Recall {{ "%.1f"|format(m.recall*100) }}%
+<table><tr><th></th><th>Said REAL</th><th>Said FAKE</th></tr><tr><th>REAL</th><td>{{ m.cm[0][0] }}</td><td>{{ m.cm[0][1] }}</td></tr><tr><th>FAKE</th><td>{{ m.cm[1][0] }}</td><td>{{ m.cm[1][1] }}</td></tr></table></div>{% endfor %}</div>
+<p><small>Student prototype, not affiliated with EcoCash or Econet. It can be wrong. Report fraud to EcoCash (114) and the police (ZRP). Checked messages are not saved, and go to an AI service only if you ask for an explanation; reported ones are saved for review.</small></p>
+<p><a href="/privacy">Privacy</a></p></main><script src="{{ url_for('static', filename='app.js') }}"></script></body></html>
